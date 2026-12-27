@@ -1,6 +1,6 @@
 name = "fourier-weight-1261-2000"
 version = "0.1.0"
-defaultTargets = ["Fourier"]
+defaultTargets = ["Fourier", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -9,3 +9,9 @@ rev = "v4.37.0"
 
 [[lean_lib]]
 name = "Fourier"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"

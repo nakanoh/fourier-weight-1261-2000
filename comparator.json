@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Books.AnalysisOfBooleanFunctions.Palomar.goal1261",
+    "Books.AnalysisOfBooleanFunctions.Palomar.degree_1_weight_1261_2000"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

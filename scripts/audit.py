@@ -20,10 +20,10 @@ assert len(set(names)) == len(names)
 audit = Path("Audit.lean")
 audit.write_text("\n".join(header + [""] + commands) + "\n")
 forbidden = re.compile(r'\b(?:sorry|admit|native_decide|unsafe|axiom)\b')
-files = sources + [audit,Path("Statements.lean")]
+files = sources + [Path("Solution.lean"),Path("Challenge.lean"),audit,Path("Statements.lean")]
 assert set(files) == set(Path(".").glob("*.lean")) | set(Path("Fourier").rglob("*.lean"))
 hits = [f"{p} line {i} {m[0]}" for p in files for i,s in enumerate(p.read_text().splitlines(),1)
-        for m in forbidden.finditer(s)]
+        for m in forbidden.finditer(s) if not (p == Path("Challenge.lean") and s == "  sorry")]
 (log/"tokens.log").write_text(f"Lean sources scanned / {len(files)}\nPattern / {forbidden.pattern}\n"
                               f"Matches / {len(hits)}\n" + "\n".join(hits))
 if hits:

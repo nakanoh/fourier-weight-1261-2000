@@ -36,7 +36,8 @@ jobs:
           pattern = re.compile(r"\b(?:sorry|admit|native_decide|unsafe|axiom)\b")
           hits = [f"{p}:{n} {m[0]}" for p in files
                   for n, line in enumerate(p.read_text().splitlines(), 1)
-                  for m in pattern.finditer(line)]
+                  for m in pattern.finditer(line)
+                  if not (p == Path("Challenge.lean") and line == "  sorry")]
           print(f"Scanned {len(files)} Lean files, {len(hits)} forbidden tokens")
           if hits:
               raise SystemExit("\n".join(hits))
@@ -54,6 +55,7 @@ jobs:
         run: |
           ulimit -s 65536
           lake build
+          lake build Challenge
 
       - name: Audit every theorem and lemma
         run: |
