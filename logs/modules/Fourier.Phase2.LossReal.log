@@ -1,0 +1,10 @@
+✔ [4573/4855] Built Fourier.Phase2.LossReal (1.7s)
+
+'_private.Fourier.Phase2.LossReal.0.Fourier.Grid.round_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase2.LossReal.0.Fourier.Grid.loss18_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase2.LossReal.0.Fourier.Grid.loss12_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fourier.Grid.loss_real' depends on axioms: [propext, Classical.choice, Quot.sound]

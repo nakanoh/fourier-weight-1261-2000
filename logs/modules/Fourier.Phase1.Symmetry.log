@@ -1,0 +1,8 @@
+✔ [4580/4855] Built Fourier.Phase1.Symmetry (5.9s)
+
+'Fourier.Blocks.swap_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.outside_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.same_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.split_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.group_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.parallel_corr' depends on axioms: [propext, Classical.choice, Quot.sound]

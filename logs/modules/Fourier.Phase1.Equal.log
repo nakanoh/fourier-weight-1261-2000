@@ -1,0 +1,6 @@
+✔ [4841/4855] Built Fourier.Phase1.Equal (1.3s)
+
+'Fourier.Blocks.bal_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.balanced_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.zero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.zero_tie' depends on axioms: [propext, Classical.choice, Quot.sound]

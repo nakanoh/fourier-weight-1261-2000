@@ -1,0 +1,4 @@
+Counter({'sharp': 66082, 'near': 53497, 'zero': 45})
+chunks 88
+label tests Counter({'table': 315932, 'endpoints': 49842, 'trial': 7358}) total 373132
+zero / small / general box / nearest 45 17892 48190 53497

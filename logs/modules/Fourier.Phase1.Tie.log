@@ -1,0 +1,7 @@
+✔ [4616/4855] Built Fourier.Phase1.Tie (1.2s)
+
+'Fourier.Blocks.signed_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.tie_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.slice_of_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.signed_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.two_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+✔ [4613/4855] Built Fourier.Phase3.Inventory (4.7s)
+
+'Fourier.Cert.histogram' does not depend on any axioms
+'Fourier.Cert.frequency_count' depends on axioms: [propext, Classical.choice]
+'Fourier.Cert.checked_products' depends on axioms: [propext, Classical.choice, Quot.sound]

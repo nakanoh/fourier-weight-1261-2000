@@ -1,0 +1,4 @@
+✔ [4547/4855] Built Fourier.Phase3.Arithmetic (310ms)
+
+'Fourier.Cert.threshold_square' does not depend on any axioms
+'Fourier.Cert.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

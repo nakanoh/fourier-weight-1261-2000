@@ -1,0 +1,6 @@
+✔ [4629/4855] Built Fourier.Phase3.Sharp (1.3s)
+
+'Fourier.Sharp.sharp_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.sharp_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.box_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.bound_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

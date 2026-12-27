@@ -1,0 +1,9 @@
+✔ [4624/4855] Built Fourier.Phase1.BalanceMoments (1.3s)
+
+'Fourier.Balance.Mode.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.first_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.last_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.mixed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.last_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.slice_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.first_sq' depends on axioms: [propext, Classical.choice, Quot.sound]

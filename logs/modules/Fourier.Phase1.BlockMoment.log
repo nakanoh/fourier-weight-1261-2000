@@ -1,0 +1,10 @@
+✔ [4550/4855] Built Fourier.Phase1.BlockMoment (4.2s)
+
+'Fourier.Blocks.signedSum_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.binomial_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.abs_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.directMoment_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.split_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.vector_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.moments_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.vector_F' depends on axioms: [propext, Classical.choice, Quot.sound]

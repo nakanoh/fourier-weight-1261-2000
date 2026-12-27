@@ -1,0 +1,6 @@
+✔ [4591/4855] Built Fourier.Phase2.Rounding (1.5s)
+
+'Fourier.Nearest.positive_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.rounding_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.PositiveLabel.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.bounded_label' depends on axioms: [propext, Classical.choice, Quot.sound]

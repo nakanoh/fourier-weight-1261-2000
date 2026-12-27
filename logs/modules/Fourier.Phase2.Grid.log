@@ -1,0 +1,3 @@
+✔ [4500/4855] Built Fourier.Phase2.Grid (820ms)
+
+'Fourier.Grid.packed_correct' depends on axioms: [propext, Classical.choice]

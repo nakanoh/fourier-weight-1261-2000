@@ -1,0 +1,13 @@
+✔ [3283/3338] Built Fourier.Phase1.Cube (1.8s)
+
+'Books.AnalysisOfBooleanFunctions.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.dual_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.F_ge_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.F_le_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]

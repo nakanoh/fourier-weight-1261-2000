@@ -1,0 +1,261 @@
+def Books.AnalysisOfBooleanFunctions.fourierCoeff : {n : ℕ} →
+  (Books.AnalysisOfBooleanFunctions.Cube (Fin n) → ℝ) → Finset (Fin n) → ℝ :=
+fun {n} f S => Finset.univ.expect fun x => f x * ∏ i ∈ S, (-1) ^ (x i).val
+def Books.AnalysisOfBooleanFunctions.fourierWeightLE : {n : ℕ} →
+  ℕ → (Books.AnalysisOfBooleanFunctions.Cube (Fin n) → ℝ) → ℝ :=
+fun {n} k f => ∑ S with S.card ≤ k, Books.AnalysisOfBooleanFunctions.fourierCoeff f S ^ 2
+def Books.AnalysisOfBooleanFunctions.IsLTF : {n : ℕ} → (Books.AnalysisOfBooleanFunctions.Cube (Fin n) → ℝ) → Prop :=
+fun {n} f =>
+  ∃ a₀ a,
+    ∀ (x : Books.AnalysisOfBooleanFunctions.Cube (Fin n)), f x = if 0 ≤ a₀ + ∑ i, a i * (-1) ^ (x i).val then 1 else -1
+def Books.AnalysisOfBooleanFunctions.Goal1261 : Prop :=
+∀ {n : ℕ} (f : Books.AnalysisOfBooleanFunctions.Cube (Fin n) → ℝ),
+  Books.AnalysisOfBooleanFunctions.IsLTF f → 1261 / 2000 ≤ Books.AnalysisOfBooleanFunctions.fourierWeightLE 1 f
+Books.AnalysisOfBooleanFunctions.weight_eq {n : ℕ} (f : Books.AnalysisOfBooleanFunctions.Cube (Fin n) → ℝ) :
+  Books.AnalysisOfBooleanFunctions.fourierWeightLE 1 f =
+    (Finset.univ.expect fun x => f x) ^ 2 + ∑ i, (Finset.univ.expect fun x => f x * (-1) ^ (x i).val) ^ 2
+Fourier.Khintchine.affine_half {n : ℕ} (f : Books.AnalysisOfBooleanFunctions.Cube (Fin n) → ℝ)
+  (hf : Books.AnalysisOfBooleanFunctions.IsLTF f) : 1 / 2 ≤ Books.AnalysisOfBooleanFunctions.fourierWeightLE 1 f
+Books.AnalysisOfBooleanFunctions.affine_regular {n : ℕ} (f : Books.AnalysisOfBooleanFunctions.Cube (Fin n) → ℝ) (c : ℝ)
+  (a : Fin n → ℝ)
+  (hf :
+    ∀ (x : Books.AnalysisOfBooleanFunctions.Cube (Fin n)), f x = if 0 ≤ c + ∑ i, a i * (-1) ^ (x i).val then 1 else -1)
+  (hc : |c| ≤ 5 / 42 * √(c ^ 2 + ∑ i, a i ^ 2)) (ha : ∀ (i : Fin n), |a i| ≤ 5 / 42 * √(c ^ 2 + ∑ j, a j ^ 2)) :
+  1261 / 2000 < Books.AnalysisOfBooleanFunctions.fourierWeightLE 1 f
+Fourier.PairCut.reduce_pair
+  (exclude :
+    ∀ {m : ℕ} (a : Fin m → ℝ) (g : Books.AnalysisOfBooleanFunctions.Cube (Fin m) → ℝ),
+      Books.AnalysisOfBooleanFunctions.Bad a g → Fourier.Cert.Prefix a 2 < 1182 / 1000 → False) :
+  Books.AnalysisOfBooleanFunctions.Goal1261
+Fourier.Quad.prefix4 {m : ℕ} (a : Fin m → ℝ) (g : Books.AnalysisOfBooleanFunctions.Cube (Fin m) → ℝ)
+  (h : Books.AnalysisOfBooleanFunctions.Bad a g) (hp : Fourier.Cert.Prefix a 2 < 1182 / 1000) :
+  Fourier.Cert.Prefix a 4 < 1842 / 1000
+Fourier.Projection.project.{u_1} {ι : Type u_1} [Fintype ι] (a ν b : ι → ℝ) {A d C Fν S : ℝ}
+  (ha : Fourier.Projection.pair a a = 1) (hd : 0 < d) (hν : Fourier.Projection.pair ν ν = d)
+  (hA : Fourier.Projection.pair a ν = A) (hgap : A ^ 2 < d) (hC : 0 ≤ C) (hCA : C ≤ A)
+  (hcap : Fourier.Projection.pair ν b ≤ Fν) (hlower : A / d * Fν + √(1 - A ^ 2 / d) * S ≤ Fourier.Projection.pair a b) :
+  C / d * Fν + √(1 - C ^ 2 / d) * S ≤ √(Fourier.Projection.pair b b)
+Fourier.Blocks.rows_ok : Fourier.Blocks.rows.all Fourier.Blocks.Row.check = true
+Fourier.Blocks.block_threshold {r : Fourier.Blocks.Row} (hr : r ∈ Fourier.Blocks.rows) :
+  √(1261 / 2000) ≤ ↑r.C * ↑r.F / ↑r.d + √(1 - ↑r.C ^ 2 / ↑r.d) * √↑r.scoreSq
+Fourier.Blocks.vector_F {m : ℕ} {r : Fourier.Blocks.Row} (hm : r.h + r.k ≤ m) (hr : r ∈ Fourier.Blocks.rows) :
+  Books.AnalysisOfBooleanFunctions.F (Fourier.Blocks.vector r m) = ↑r.F
+Fourier.Blocks.signed_block {m : ℕ} {r : Fourier.Blocks.Row} (a : Fin m → ℝ) (hm : r.h + r.k ≤ m)
+  (hr : r ∈ Fourier.Blocks.rows) :
+  (Finset.univ.expect fun x =>
+      Fourier.Projection.signZero (Books.AnalysisOfBooleanFunctions.form (Fourier.Blocks.vector r m) x) *
+        Books.AnalysisOfBooleanFunctions.form a x) =
+    Fourier.Blocks.blockLinear a r
+Fourier.Blocks.two_cut {m : ℕ} {r : Fourier.Blocks.Row} {a : Fin m → ℝ}
+  {g : Books.AnalysisOfBooleanFunctions.Cube (Fin m) → ℝ} (h : Books.AnalysisOfBooleanFunctions.Bad a g)
+  (hr : r ∈ Fourier.Blocks.rows) (hk : r.k = 2) : Fourier.Cert.Prefix a r.h + Fourier.Cert.Prefix a (r.h + r.k) < ↑r.C
+Fourier.Blocks.equal_iff {m : ℕ} {r : Fourier.Blocks.Row} (a : Fin m → ℝ) (hm : r.h + r.k ≤ m)
+  (hr : r ∈ Fourier.Blocks.rows) (hz : r.h = 0) :
+  Fourier.Blocks.SliceEstimate a r ↔
+    √(1 - Fourier.Projection.pair a (Fourier.Blocks.vector r m) ^ 2 / ↑r.d) * √↑r.scoreSq ≤
+      Finset.univ.expect fun x =>
+        if Books.AnalysisOfBooleanFunctions.form (Fourier.Blocks.vector r m) x = 0 then
+          |Books.AnalysisOfBooleanFunctions.form a x|
+        else 0
+Fourier.Poly.polynomial_bound (n : ℕ) (hn : n < 7) (y : ℝ) :
+  Fourier.Poly.series (Fourier.Cert.coeffs n) 1 y ≤ |y| + 6 / 10000000
+Fourier.Nearest.bounded_label {m : ℕ} (a : Fin m → ℝ) (hn : ∑ i, a i ^ 2 = 1) (ha : ∀ (i : Fin m), 0 ≤ a i)
+  (hs : Antitone a) {z : ℝ} (hz : 0 ≤ z) (hz12 : z ≤ 12) (hsmall : ∀ (i : Fin m), z * a i < 5 / 2)
+  (hp : Real.exp (-(Real.pi ^ 2 / 2) * (12 - z) ^ 2) < ∏ i, Real.cos (Real.pi * (z * a i))) :
+  ∃ h k,
+    Fourier.Nearest.PositiveLabel a z h k ∧
+      4 * h + k ≤ 144 ∧
+        ∏ i, Real.cos (Real.pi * (z * a i)) ≤
+          Real.exp
+            (-(Real.pi ^ 2 / 2) *
+              (z ^ 2 + ↑(4 * h + k) - 2 * z * (Fourier.Cert.Prefix a h + Fourier.Cert.Prefix a (h + k))))
+Fourier.BoxBound.first_leaf (hG : Fourier.Poly.Minorants) {m : ℕ} (a : Fin m → ℝ) (hn : ∑ i, a i ^ 2 = 1)
+  (ha : ∀ (i : Fin m), 0 ≤ a i) (hs : Antitone a) (hm : 0 < m) (hb : Fourier.Cert.InBox a Fourier.BoxBound.firstBox) :
+  √(1261 / 2000) < Books.AnalysisOfBooleanFunctions.F a
+Fourier.Cert.size_certificate : Fourier.Cert.nodes Fourier.Cert.certificate = 8369
+Fourier.Cert.leaf_count : Fourier.Cert.leaves Fourier.Cert.certificate = 4185
+Fourier.Cert.certificate_tally :
+  Fourier.Cert.tally Fourier.Cert.certificate Fourier.Cert.root =
+    3928 + 47 * 10000 + 157 * 10000 ^ 2 + 49 * 10000 ^ 3 + 4 * 10000 ^ 4
+Fourier.Cert.histogram :
+  List.map (fun k => Fourier.Cert.countRow k Fourier.Cert.witnesses) (List.range 7) = [1189, 1641, 675, 343, 64, 11, 5]
+Fourier.Cert.frequency_count :
+  (List.map (fun k => Fourier.Cert.countRow k Fourier.Cert.witnesses * (Fourier.Cert.coeffs k).length)
+        (List.range 7)).sum =
+    119624
+Fourier.Cert.arithmetic_ok : Fourier.Cert.check Fourier.Cert.certificate Fourier.Cert.witnesses Fourier.Cert.root = true
+def Fourier.Blocks.TieBound : {m : ℕ} → (Fin m → ℝ) → Fourier.Blocks.Row → Prop :=
+fun {m} a r =>
+  Fourier.Projection.pair a (Fourier.Blocks.vector r m) / ↑r.d * ↑r.F - Fourier.Blocks.blockLinear a r +
+      √(1 - Fourier.Projection.pair a (Fourier.Blocks.vector r m) ^ 2 / ↑r.d) * √↑r.scoreSq ≤
+    Finset.univ.expect fun x =>
+      if Books.AnalysisOfBooleanFunctions.form (Fourier.Blocks.vector r m) x = 0 then
+        |Books.AnalysisOfBooleanFunctions.form a x|
+      else 0
+def Fourier.BoxBound.Remaining : {m : ℕ} → (Fin m → ℝ) → Fourier.Cert.Box → ℕ → List ℕ → ℕ → ℕ → Prop :=
+fun {m} a b n x x_1 x_2 => List.brecOn (motive := fun x => ℕ → ℕ → Prop) x (Fourier.BoxBound.Remaining._f a b n) x_1 x_2
+def Fourier.Cert.unverified : {m : ℕ} → (Fin m → ℝ) → Fourier.Cert.Box → ℕ → ℕ → Prop :=
+fun {m} a b n v => Fourier.Cert.InBox a b → Fourier.BoxBound.Remaining a b (min 8 b.depth) (Fourier.Cert.coeffs n) 1 v
+def Fourier.SliceControl : Prop :=
+∀ {m : ℕ} (a : Fin m → ℝ),
+  144 ≤ m →
+    ∑ i, a i ^ 2 = 1 →
+      (∀ (i : Fin m), 0 ≤ a i) →
+        Antitone a →
+          (∀ (i : Fin m), a i < 4 / 5) →
+            (∃ i, 5 / 42 < a i) →
+              Fourier.Cert.Prefix a 2 < 1182 / 1000 →
+                Fourier.Cert.Prefix a 4 < 1842 / 1000 →
+                  ∀ r ∈ Fourier.Blocks.rows,
+                    ↑r.C ≤ Fourier.Cert.Prefix a r.h + Fourier.Cert.Prefix a (r.h + r.k) →
+                      r.k ≠ 2 → Fourier.Blocks.TieBound a r
+def Fourier.ProductControl : Prop :=
+∀ {m : ℕ} (a : Fin m → ℝ),
+  144 ≤ m →
+    ∑ i, a i ^ 2 = 1 →
+      (∀ (i : Fin m), 0 ≤ a i) →
+        Antitone a →
+          (∀ (i : Fin m), a i < 4 / 5) →
+            (∃ i, 5 / 42 < a i) →
+              Fourier.Cert.Prefix a 2 < 1182 / 1000 →
+                Fourier.Cert.Prefix a 4 < 1842 / 1000 →
+                  (∀ r ∈ Fourier.Blocks.rows, Fourier.Cert.Prefix a r.h + Fourier.Cert.Prefix a (r.h + r.k) < ↑r.C) →
+                    Fourier.Cert.Each (Fourier.Cert.unverified a) Fourier.Cert.certificate Fourier.Cert.witnesses
+                      Fourier.Cert.root
+Fourier.reduce_to_two_estimates (hs : Fourier.SliceControl) (hd : Fourier.ProductControl) :
+  Books.AnalysisOfBooleanFunctions.Goal1261
+Fourier.Balance.even_gap {k : ℕ} {ι : Type} [DecidableEq ι] [Fintype ι] [Nonempty (Fourier.Balance.Slice k)]
+  (hk : 2 ≤ k) (he : k % 2 = 0) (f : Fourier.Balance.State k ι → ℝ)
+  (hf : ∀ (x : Fourier.Balance.State k ι), f (Fourier.Balance.negAll x) = f x) :
+  Fourier.Balance.rate k * ((Finset.univ.expect fun p => f p ^ 2) - (Finset.univ.expect fun p => f p) ^ 2) ≤
+    Finset.univ.expect fun p => f p * (Fourier.Balance.lap k ι).op f p
+Fourier.Balance.balanced {k n : ℕ} (hk : 2 ≤ k) (he : k % 2 = 0) (b : Fin k → ℝ) (t : Fin n → ℝ) (s : ℝ) :
+  (Finset.univ.expect fun x => if Fourier.Blocks.signedSum x = 0 then 1 else 0) *
+      √(↑k * (↑k - 2) / (2 * (↑k - 1) ^ 2) * (∑ i, b i ^ 2 - (∑ i, b i) ^ 2 / ↑k) + (∑ i, t i ^ 2 + s ^ 2) / 2) ≤
+    Finset.univ.expect fun x =>
+      if Fourier.Blocks.signedSum x.1 = 0 then
+        |s + Books.AnalysisOfBooleanFunctions.form b x.1 + Books.AnalysisOfBooleanFunctions.form t x.2|
+      else 0
+Fourier.Omit.omit_two {k : ℕ} (hk : 6 ≤ k) (b : Fin k → ℝ) (hb : ∑ i, b i = 0) (H T : ℝ) (hT : 0 ≤ T) :
+  √(Fourier.Omit.alpha k ^ 2 * ∑ i, b i ^ 2 + (↑k - 2) / ↑k * H ^ 2 + T) ≤
+    (∑ i,
+        ∑ j,
+          if i = j then 0
+          else √((↑k - 2) * (↑k - 4) / (↑k - 3) ^ 2 * Fourier.Omit.variance b i j + (H - (b i + b j)) ^ 2 + T)) /
+      (↑k * (↑k - 1))
+Fourier.Omit.shifted (hb : Fourier.Blocks.BalancedBound) {k n : ℕ} (hk : 6 ≤ k) (he : k % 2 = 0) (c : Fin k → ℝ)
+  (t : Fin n → ℝ) (s : ℝ) (σ : ZMod 2) :
+  (Finset.univ.expect fun y =>
+        if Fourier.Blocks.signedSum y = 2 * Books.AnalysisOfBooleanFunctions.bit σ then 1 else 0) *
+      √((Fourier.Omit.alpha k ^ 2 * Fourier.Blocks.cen c +
+              (↑k - 2) / ↑k * (s + (2 * Books.AnalysisOfBooleanFunctions.bit σ * ∑ i, c i) / ↑k) ^ 2 +
+            ∑ i, t i ^ 2) /
+          2) ≤
+    Finset.univ.expect fun y =>
+      if Fourier.Blocks.signedSum y = 2 * Books.AnalysisOfBooleanFunctions.bit σ then
+        Finset.univ.expect fun z =>
+          |s + Books.AnalysisOfBooleanFunctions.form c y + Books.AnalysisOfBooleanFunctions.form t z|
+      else 0
+Fourier.Blocks.shift_radius {r : Fourier.Blocks.Row} (hr : r ∈ Fourier.Blocks.rows) (he : r.e = -1) :
+  ↑r.ellSq ≤ ↑(Fourier.Blocks.mass 1 r.k) ^ 2 * Fourier.Omit.alpha r.k ^ 2 / 2
+Fourier.Blocks.one_heavy_tie {m : ℕ} {r : Fourier.Blocks.Row} (hb : Fourier.Blocks.BalancedBound)
+  (hr : r ∈ Fourier.Blocks.rows) (he : r.e = -1) (a : Fin m → ℝ) (hm : r.h + r.k ≤ m) (ha : ∑ i, a i ^ 2 = 1) :
+  Fourier.Blocks.TieBound a r
+Fourier.Blocks.zero_tie {m : ℕ} {r : Fourier.Blocks.Row} (hb : Fourier.Blocks.BalancedBound)
+  (hr : r ∈ Fourier.Blocks.rows) (hz : r.h = 0) (a : Fin m → ℝ) (hm : r.h + r.k ≤ m) (ha : ∑ i, a i ^ 2 = 1) :
+  Fourier.Blocks.TieBound a r
+Fourier.Match.positive {h k n : ℕ} (b : Fin h → ℝ) (c : Fin k → ℝ) (t : Fin n → ℝ) (r : Fourier.Blocks.Row)
+  (hr : r ∈ Fourier.Blocks.rows) (hh : r.h = h) (hk : r.k = k) (he : 0 < r.e) :
+  √(↑r.ellSq * (Fourier.Blocks.cen b + Fourier.Blocks.cen c + ∑ i, t i ^ 2) +
+        ↑(Fourier.Blocks.moment h k) ^ 2 / 2 * ((∑ i, b i) / ↑h - (2 * ∑ i, c i) / ↑k) ^ 2) ≤
+    Fourier.Blocks.tied b c t
+Fourier.Blocks.two_heavy_tie {r : Fourier.Blocks.Row} {m : ℕ} (hb : Fourier.Blocks.BalancedBound)
+  (hr : r ∈ Fourier.Blocks.rows) (he : r.e = -2) (a : Fin m → ℝ) (hm : r.h + r.k ≤ m) (ha : ∑ i, a i ^ 2 = 1) :
+  Fourier.Blocks.TieBound a r
+Fourier.all_ties {m : ℕ} (a : Fin m → ℝ) (ha : ∑ i, a i ^ 2 = 1) {r : Fourier.Blocks.Row} (hr : r ∈ Fourier.Blocks.rows)
+  (hm : r.h + r.k ≤ m) : Fourier.Blocks.TieBound a r
+Fourier.slice_control : Fourier.SliceControl
+Fourier.Trig.prod_small.{u_1} {ι : Type u_1} (s : Finset ι) {a l : ι → ℝ} {z : ℝ} (hz : 0 ≤ z)
+  (hn : ∑ i ∈ s, a i ^ 2 = 1) (ha : ∀ i ∈ s, z * a i ≤ 1 / 2) (hl : ∀ i ∈ s, 0 ≤ l i) (hb : ∀ i ∈ s, l i ≤ a i) :
+  |∏ i ∈ s, Real.cos (Real.pi * (z * a i))| ≤
+    (∏ i ∈ s, Real.cos (Real.pi * (z * l i))) * Real.exp (-(Real.pi ^ 2 / 2) * (z ^ 2 * (1 - ∑ i ∈ s, l i ^ 2)))
+Fourier.BoxBound.sharp_product {m : ℕ} (a : Fin m → ℝ) (hn : ∑ i, a i ^ 2 = 1) (ha : ∀ (i : Fin m), 0 ≤ a i)
+  (hs : Antitone a) (b : Fourier.Cert.Box) (hb : Fourier.Cert.InBox a b) (n j : ℕ) (hm : n < m) :
+  |∏ i, Real.cos (Fourier.Poly.freq j * a i)| ≤
+    (∏ i ∈ Fourier.BoxBound.headSet m n, Real.cos (Real.pi * (↑(Fourier.BoxBound.gaps b j ↑i) / 5000000))) *
+      Real.exp
+        (-(Real.pi ^ 2 / 2) *
+          ((↑(Fourier.BoxBound.slope b n j) / 5000000) ^ 2 * (↑(Fourier.BoxBound.mass b n) / 1000000000000)))
+Fourier.Sharp.sharp_box {m : ℕ} (a : Fin m → ℝ) (hn : ∑ i, a i ^ 2 = 1) (ha : ∀ (i : Fin m), 0 ≤ a i) (hs : Antitone a)
+  (b : Fourier.Cert.Box) (hb : Fourier.Cert.InBox a b) (n j : ℕ) (hm : n < m) :
+  |∏ i, Real.cos (Fourier.Poly.freq j * a i)| ≤
+    (∏ i ∈ Fourier.BoxBound.headSet m n, Real.cos (Real.pi * (↑(Fourier.BoxBound.gaps b j ↑i) / 5000000))) *
+      Real.exp
+        (-(Real.pi ^ 2 / 2) *
+          ((↑(Fourier.Sharp.slope12 b n j) / 5000000000000) ^ 2 * (↑(Fourier.BoxBound.mass b n) / 1000000000000)))
+Fourier.Sharp.bound_sound {m : ℕ} (a : Fin m → ℝ) (hn : ∑ i, a i ^ 2 = 1) (ha : ∀ (i : Fin m), 0 ≤ a i)
+  (hs : Antitone a) (b : Fourier.Cert.Box) (hb : Fourier.Cert.InBox a b) (n j : ℕ) (hm : n < m) :
+  100000000 * ∏ i, Real.cos (Fourier.Poly.freq j * a i) ≤ ↑(Fourier.Sharp.bound b n j)
+Fourier.Trig.score_cauchy.{u_1} {ι : Type u_1} (s : Finset ι) {a δ : ι → ℝ} {k : ι → ℕ} {r : ℝ}
+  (hn : ∑ i ∈ s, a i ^ 2 = 1) (hr : 0 < r) (hδ : ∀ i ∈ s, δ i ^ 2 ≤ (a i - r * ↑(k i)) ^ 2) :
+  ∑ i ∈ s, a i * ↑(k i) ≤ (1 + r ^ 2 * ∑ i ∈ s, ↑(k i) ^ 2 - ∑ i ∈ s, δ i ^ 2) / (2 * r)
+Fourier.Cap.upper_sound {m : ℕ} (a : Fin m → ℝ) (hn : ∑ i, a i ^ 2 = 1) (hs : Antitone a) (b : Fourier.Cert.Box)
+  (hb : Fourier.Cert.InBox a b) (n h k t : ℕ) (hm : n < m) (hf : h + k ≤ m) :
+  10000000000 * (Fourier.Cert.Prefix a h + Fourier.Cert.Prefix a (h + k)) ≤ ↑(Fourier.Cap.upper b n h k t)
+Fourier.Window.sound {m : ℕ} (a : Fin m → ℝ) (hm : 144 ≤ m) (b : Fourier.Cert.Box) (hb : Fourier.Cert.InBox a b)
+  (h k j hl hu ll lu : ℕ) (hlbl : Fourier.Nearest.PositiveLabel a (↑j / 5) h k) (hd : 4 * h + k ≤ 144)
+  (hc : Fourier.Window.check b j hl hu ll lu = true) : hl ≤ h ∧ h ≤ hu ∧ ll ≤ h + k ∧ h + k ≤ lu
+Fourier.Radial.sound {m : ℕ} (a : Fin m → ℝ) (hn : ∑ i, a i ^ 2 = 1) (h k j R dl du : ℕ) (hk : h + k ≤ m)
+  (hc : Fourier.Radial.check j R dl du = true)
+  (hbad :
+    (↑j / 5) ^ 2 + ↑(4 * h + k) - 2 * (↑j / 5) * (Fourier.Cert.Prefix a h + Fourier.Cert.Prefix a (h + k)) <
+      ↑R / 10000000000) :
+  dl ≤ 4 * h + k ∧ 4 * h + k ≤ du
+Fourier.Batch.sweep_sound {m : ℕ} (a : Fin m → ℝ) (s : Fourier.Batch.Ready a) (b : Fourier.Cert.Box)
+  (hb : Fourier.Cert.InBox a b) (n j R hints hl hu ll lu dl du h k : ℕ) (hm : n < m) (hd : 4 * h + k ≤ 144)
+  (he : k % 2 = 0) (hw : hl ≤ h ∧ h ≤ hu ∧ ll ≤ h + k ∧ h + k ≤ lu) (hr : dl ≤ 4 * h + k ∧ 4 * h + k ≤ du)
+  (ht : Fourier.Batch.sweep b n j R hints hl hu ll lu dl du = true) :
+  ↑R / 10000000000 ≤
+    (↑j / 5) ^ 2 + ↑(4 * h + k) - 2 * (↑j / 5) * (Fourier.Cert.Prefix a h + Fourier.Cert.Prefix a (h + k))
+Fourier.Batch.near_sound {m : ℕ} (a : Fin m → ℝ) (s : Fourier.Batch.Ready a) (b : Fourier.Cert.Box)
+  (hb : Fourier.Cert.InBox a b) (n j R hints hl hu ll lu dl du : ℕ) (hm : n < m)
+  (ht : Fourier.Batch.near b n j R hints hl hu ll lu dl du = true) :
+  100000000 * ∏ i, Real.cos (Fourier.Poly.freq j * a i) ≤ ↑(Fourier.Batch.gauss R)
+Fourier.Batch.batch_sound {m : ℕ} (a : Fin m → ℝ) (s : Fourier.Batch.Ready a) (ps : List Fourier.Batch.Item)
+  (ws : List (List ℕ)) (ht : Fourier.Batch.batch ps ws = true) (p : Fourier.Batch.Item) :
+  p ∈ ps → Fourier.Cert.InBox a p.box → Fourier.Poly.ValidDigits a (Fourier.Cert.coeffs p.row) 1 p.v
+Fourier.Batch.gathered :
+  Fourier.Batch.gather Fourier.Cert.certificate Fourier.Cert.witnesses Fourier.Cert.root = Fourier.Batch.items
+Fourier.Batch.every_item {m : ℕ} (a : Fin m → ℝ) (s : Fourier.Batch.Ready a) :
+  Fourier.Batch.ItemsValid a Fourier.Batch.items
+Fourier.Batch.gather_sound {m : ℕ} (a : Fin m → ℝ) (hm : 144 ≤ m) (ha : ∀ (i : Fin m), 0 ≤ a i) (hs : Antitone a)
+  (t : Fourier.Cert.Tree) (w : Fourier.Cert.Table) (b : Fourier.Cert.Box)
+  (hw : Fourier.Cert.wellFormed t b.depth = true) (hc : Fourier.Cert.check t w b = true)
+  (hhi : ∀ (i : ℕ), b.hi i ≤ 800000) (hlo : ∀ (i : ℕ), b.lo i ≤ 800000)
+  (H :
+    ∀ p ∈ Fourier.Batch.gather t w b,
+      Fourier.Cert.InBox a p.box → Fourier.Poly.ValidDigits a (Fourier.Cert.coeffs p.row) 1 p.v) :
+  Fourier.Cert.Each (Fourier.Cert.unverified a) t w b
+Fourier.product_control : Fourier.ProductControl
+Books.AnalysisOfBooleanFunctions.goal1261 : Books.AnalysisOfBooleanFunctions.Goal1261
+Books.AnalysisOfBooleanFunctions.degree_1_weight_1261_2000 {n : ℕ} (f : (Fin n → ZMod 2) → ℝ)
+  (hf : Books.AnalysisOfBooleanFunctions.IsLTF f) : 1261 / 2000 ≤ Books.AnalysisOfBooleanFunctions.fourierWeightLE 1 f
+theorem Books.AnalysisOfBooleanFunctions.goal1261 : Books.AnalysisOfBooleanFunctions.Goal1261 :=
+fun {n} => Fourier.reduce_to_two_estimates (fun {m} => Fourier.slice_control) fun {m} => Fourier.product_control
+theorem Books.AnalysisOfBooleanFunctions.degree_1_weight_1261_2000 : ∀ {n : ℕ} (f : (Fin n → ZMod 2) → ℝ),
+  Books.AnalysisOfBooleanFunctions.IsLTF f → 1261 / 2000 ≤ Books.AnalysisOfBooleanFunctions.fourierWeightLE 1 f :=
+fun {n} f hf => Books.AnalysisOfBooleanFunctions.goal1261 f hf
+'Fourier.all_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.slice_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.batch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.gathered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.product_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.reduce_to_two_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.Goal1261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.goal1261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.degree_1_weight_1261_2000' depends on axioms: [propext, Classical.choice, Quot.sound]
+fun {n} => degree_1_weight_1261_2000 : ∀ {n : ℕ} (f : (Fin n → ZMod 2) → ℝ), IsLTF f → 1261 / 2000 ≤ fourierWeightLE 1 f
+have this := fun n f hf => Eq.mpr (id (congrArg (fun _a => 1261 / 2000 ≤ _a) (Eq.symm (weight_eq f)))) (goal1261 f hf);
+this : ∀ (n : ℕ) (f : (Fin n → ZMod 2) → ℝ),
+  (∃ c a, ∀ (x : Fin n → ZMod 2), f x = if 0 ≤ c + ∑ i, a i * (-1) ^ (x i).val then 1 else -1) →
+    1261 / 2000 ≤ (𝔼 x, f x) ^ 2 + ∑ i, (𝔼 x, f x * (-1) ^ (x i).val) ^ 2

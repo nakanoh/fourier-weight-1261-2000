@@ -1,0 +1,6 @@
+✔ [4574/4855] Built Fourier.Phase2.Minorant (1.2s)
+
+'Fourier.Poly.series_eq_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.coeffs_mem' depends on axioms: [propext, Classical.choice]
+'Fourier.Poly.tick_of_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.minorants_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+✔ [4589/4855] Built Fourier.Phase3.Radial (1.7s)
+
+'Fourier.Radial.far_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Radial.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Radial.sound' depends on axioms: [propext, Classical.choice, Quot.sound]

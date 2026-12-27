@@ -1,0 +1,17 @@
+✔ [4562/4855] Built Fourier.Phase1.OmitCount (1.5s)
+
+'Fourier.Omit.push_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.push_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.sum_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.expect_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.idx_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.idx_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.sum_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.insertPair_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.form_insertPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.signedSum_insertPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.expect_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.sum_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.double_count_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.count' depends on axioms: [propext, Classical.choice, Quot.sound]

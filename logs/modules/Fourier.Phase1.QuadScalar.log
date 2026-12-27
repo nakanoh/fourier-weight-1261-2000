@@ -1,0 +1,7 @@
+✔ [3304/3430] Built Fourier.Phase1.QuadScalar (2.2s)
+
+'_private.Fourier.Phase1.QuadScalar.0.Fourier.Projection.scaled_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fourier.Projection.quad_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.quad_dominant' depends on axioms: [propext, Classical.choice, Quot.sound]

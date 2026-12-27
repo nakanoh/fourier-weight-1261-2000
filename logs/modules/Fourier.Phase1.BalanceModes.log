@@ -1,0 +1,9 @@
+✔ [4602/4855] Built Fourier.Phase1.BalanceModes (1.5s)
+
+'Fourier.Balance.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.freq_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.freq_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.mon_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.word_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.mon_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.even_mon' depends on axioms: [propext, Classical.choice, Quot.sound]

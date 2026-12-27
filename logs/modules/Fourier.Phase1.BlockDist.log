@@ -1,0 +1,4 @@
+✔ [4563/4855] Built Fourier.Phase1.BlockDist (1.3s)
+
+'Fourier.Blocks.split_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.block_dist' depends on axioms: [propext, Classical.choice, Quot.sound]

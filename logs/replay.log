@@ -1,0 +1,10 @@
+Sequential kernel replay for the interfaces. LEAN_NUM_THREADS=1
+lake env leanchecker -v Fourier.Phase1.Complete
+replaying Fourier.Phase1.Complete
+Exit code / 0
+lake env leanchecker -v Fourier.Reduction
+replaying Fourier.Reduction
+Exit code / 0
+lake env leanchecker -v Fourier.Phase3.Complete
+replaying Fourier.Phase3.Complete
+Exit code / 0

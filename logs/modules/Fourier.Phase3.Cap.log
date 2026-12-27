@@ -1,0 +1,13 @@
+✔ [4610/4855] Built Fourier.Phase3.Cap (1.6s)
+
+'Fourier.Cap.tag_eq' depends on axioms: [propext]
+'Fourier.Cap.total_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.tail_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.tail_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.cap_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.endSum_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.residual_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.nat_sub_le_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.trial_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

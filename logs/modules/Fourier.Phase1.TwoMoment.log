@@ -1,0 +1,15 @@
+✔ [4568/4855] Built Fourier.Phase1.TwoMoment (2.3s)
+
+'_private.Fourier.Phase1.TwoMoment.0.Fourier.Blocks.cast_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase1.TwoMoment.0.Fourier.Blocks.cast_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase1.TwoMoment.0.Fourier.Blocks.addRat_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase1.TwoMoment.0.Fourier.Blocks.checked_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fourier.Blocks.two_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

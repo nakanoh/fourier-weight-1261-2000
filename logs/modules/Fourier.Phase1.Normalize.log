@@ -1,0 +1,17 @@
+✔ [3291/3340] Built Fourier.Phase1.Normalize (1.4s)
+
+'Books.AnalysisOfBooleanFunctions.strict_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.expect_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.expect_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.lift_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.pad_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.pad_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.descending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.polarity_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.relabel_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.relabel_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.relabel_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.Bad.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.toBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.reduce1261' depends on axioms: [propext, Classical.choice, Quot.sound]

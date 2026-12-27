@@ -1,0 +1,6 @@
+✔ [4593/4855] Built Fourier.Phase1.TwoCut (1.7s)
+
+'Fourier.Blocks.parallel_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.two_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.equal_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

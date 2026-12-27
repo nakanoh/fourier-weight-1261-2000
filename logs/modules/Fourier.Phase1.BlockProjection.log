@@ -1,0 +1,8 @@
+✔ [4553/4855] Built Fourier.Phase1.BlockProjection (1.8s)
+
+'Fourier.Blocks.mark_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.row_length' depends on axioms: [propext, Quot.sound]
+'Fourier.Blocks.vector_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.vector_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.vector_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.block_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+✔ [3279/3334] Built Fourier.Phase3.RealTree (1.2s)
+
+'Fourier.Cert.prefix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.prefix_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.box_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.box_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.real_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.wellFormed_depth' depends on axioms: [propext]
+'Fourier.Cert.real_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.real_tree_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.real_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+✔ [4633/4855] Built Fourier.Phase1.Balance (1.6s)
+
+'Fourier.Balance.lin_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.lin_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.lin_ener' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.neg_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]

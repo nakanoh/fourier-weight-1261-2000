@@ -1,0 +1,8 @@
+✔ [4579/4855] Built Fourier.Phase1.BalanceLap (2.3s)
+
+'Fourier.Balance.sw_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.fl_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.inv_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.lap_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.contract_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.contract' depends on axioms: [propext, Classical.choice, Quot.sound]

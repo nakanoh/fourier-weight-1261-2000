@@ -1,0 +1,13 @@
+✔ [4615/4855] Built Fourier.Phase1.BalanceGap (1.1s)
+
+'Fourier.Balance.kernel_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.kernel_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.bit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.kernel_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.unique_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.bump_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.bump_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.even_bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.even_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.even_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

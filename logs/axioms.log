@@ -1,0 +1,890 @@
+'Fourier.Balance.lin_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.lin_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.lin_ener' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.neg_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.kernel_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.kernel_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.bit_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.kernel_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.unique_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.bump_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.bump_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.even_bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.even_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.even_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.sw_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.fl_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.inv_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.lap_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.contract_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.freq_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.freq_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.mon_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.word_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.mon_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.even_mon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Mode.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.first_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.last_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.mixed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.last_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.slice_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.first_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.word_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.word_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.word_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.word_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.cross_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.head_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.word_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.tail_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Span.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Span.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Span.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Span.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Span.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Mode.zero_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Span.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.bil_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.bil_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.ImageGap.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.split_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.block_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.signedSum_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.binomial_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.abs_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.directMoment_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.split_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.vector_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.moments_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.vector_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.mark_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.row_length' depends on axioms: [propext, Quot.sound]
+'Fourier.Blocks.vector_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.vector_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.vector_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.block_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.keys' does not depend on any axioms
+'Fourier.Blocks.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.gap_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows000_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows012_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows024_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows036_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows048_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows060_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows072_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows084_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows096_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows108_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows120_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows132_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows144_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows156_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows168_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows180_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows192_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows204_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows216_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows228_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows240_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows252_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows264_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows276_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows288_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows300_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.rows_count' does not depend on any axioms
+'Fourier.Blocks.rows_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.fac_eq' does not depend on any axioms
+'Fourier.Blocks.binom_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.series_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.meets_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.row_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.row_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.block_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.contrast_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.balanced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.all_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.slice_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.reduce_to_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.bit_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.dual_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.F_ge_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.F_le_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.ellipsoid_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.ellipsoid_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.ellipsoid_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.slice_of_ellipsoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.ellipsoid_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.slice_of_block_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.bal_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.balanced_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.zero_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.zero_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.addInt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.cast_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm012' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm036' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm048' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm060' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm072' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm084' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm096' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm120' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm132' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm144' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm156' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm168' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm180' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm192' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm204' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm228' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm240' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm252' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm264' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm276' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm288' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm300' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.heavy_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fourier.Blocks.heavy_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.flip_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.flip_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.flip_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.depends_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.symmetric_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.expect_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.expect_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.variance_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.energy_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.variance_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.poincare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.diff_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.corr_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.second_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.symm_abs_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.energy_abs_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.normalized_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.homogeneous_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Khintchine.affine_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.jensen_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.jensen_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.cs4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.jensen4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.three_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.count_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.equiv_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.pairs_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.form_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.tie_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.tie_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.tie_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.tie_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.aggregated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.row_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.row_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.commute4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.perm_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.perm_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.onTie_le_tied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.onTie_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.tied_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.V_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.V_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.mean_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.mean_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.mean_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.delta_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.root_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.strict_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.expect_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.expect_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.lift_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.pad_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.pad_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.descending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.polarity_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.relabel_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.relabel_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.relabel_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.Bad.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.toBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.reduce1261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.total_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.total_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.total_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.total_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.total_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.total_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.total_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.total_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.total_pair_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.total_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.variance_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.three_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.scalar_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.allocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.lam_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.support_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.alpha_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.total_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.omit_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.push_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.push_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.sum_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.expect_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.idx_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.idx_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.sum_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.insertPair_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.form_insertPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.signedSum_insertPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.expect_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.sum_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.double_count_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.centered_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.cen_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.centered_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.rest_cen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.one_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.one_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.one_heavy_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.same_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.withHead_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.opposite_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.bit_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.split_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.corr_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.corr_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.flip_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.flip_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.flip_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.event_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.event_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.flip_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.event_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.event_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.threshold_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.event_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.event_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.event_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.event_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.weighted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.weight_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.norm_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.residual_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.residual_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.residual_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.residual_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.tie_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.pair_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.top_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.prefix_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.prefix_lt_of_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.normalize_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.pad_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.strict_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.strict_from_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.reduce_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.pair_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.pair_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.pair_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.pair_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.pair_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.event_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.two_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.three_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.dominant_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.shift_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.four_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.strict_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.pair_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.event_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.support_at_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.project_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.flip_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.fourth_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.attach_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.split_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.attach_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.attach_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.attach_z_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.lower_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.pair_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.top_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.four_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.pair_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.delta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.mark_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.mark_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.gap4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.norm4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.dom_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.cut4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.prefix4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.QuadScalar.0.Fourier.Projection.scaled_chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fourier.Projection.quad_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Projection.quad_dominant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.transverse_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.dval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.dpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.radius_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.ellipse_to_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.minus_one_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.approx_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.shift_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.cen_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.cen_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.split_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.swap_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.outside_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.same_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.split_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.group_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.parallel_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.signed_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.tie_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.slice_of_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.signed_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.two_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.tie_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.tie_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.tie_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.balanced_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.parallel_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.two_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.equal_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.equal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.two_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.two_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.gap_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.gap_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.gap_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.two_heavy_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.level_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.tail_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.level_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.two_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.two_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.TwoMoment.0.Fourier.Blocks.cast_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase1.TwoMoment.0.Fourier.Blocks.cast_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase1.TwoMoment.0.Fourier.Blocks.addRat_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase1.TwoMoment.0.Fourier.Blocks.checked_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fourier.Blocks.two_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.dot_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.F_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.correct_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.fast_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.fast_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.totals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Fixed.up_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Fixed.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Fixed.sqUp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Fixed.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Fixed.exp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.packed_correct' depends on axioms: [propext, Classical.choice]
+'_private.Fourier.Phase2.LossReal.0.Fourier.Grid.round_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase2.LossReal.0.Fourier.Grid.loss18_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase2.LossReal.0.Fourier.Grid.loss12_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fourier.Grid.loss_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.series_eq_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.coeffs_mem' depends on axioms: [propext, Classical.choice]
+'Fourier.Poly.tick_of_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.minorants_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.card_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.as_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.firstN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.label_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.label_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.label_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.finite_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.tail_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.prod_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.positive_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.rounding_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.PositiveLabel.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.bounded_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.grid0' does not depend on any axioms
+'Fourier.Grid.grid125' does not depend on any axioms
+'Fourier.Grid.grid250' does not depend on any axioms
+'Fourier.Grid.grid375' does not depend on any axioms
+'Fourier.Grid.grid500' does not depend on any axioms
+'Fourier.Grid.grid625' does not depend on any axioms
+'Fourier.Grid.grid750' does not depend on any axioms
+'Fourier.Grid.grid875' does not depend on any axioms
+'Fourier.Grid.grid1000' does not depend on any axioms
+'Fourier.Grid.grid1125' does not depend on any axioms
+'Fourier.Grid.grid1250' does not depend on any axioms
+'Fourier.Grid.grid1375' does not depend on any axioms
+'Fourier.Grid.grid1500' does not depend on any axioms
+'Fourier.Grid.grid1625' does not depend on any axioms
+'Fourier.Grid.grid1750' does not depend on any axioms
+'Fourier.Grid.grid1875' does not depend on any axioms
+'Fourier.Grid.grid2000' does not depend on any axioms
+'Fourier.Grid.grid2125' does not depend on any axioms
+'Fourier.Grid.grid2250' does not depend on any axioms
+'Fourier.Grid.grid2375' does not depend on any axioms
+'Fourier.Grid.grid2500' does not depend on any axioms
+'Fourier.Grid.grid2625' does not depend on any axioms
+'Fourier.Grid.grid2750' does not depend on any axioms
+'Fourier.Grid.grid2875' does not depend on any axioms
+'Fourier.Grid.grid3000' does not depend on any axioms
+'Fourier.Grid.grid3125' does not depend on any axioms
+'Fourier.Grid.grid3250' does not depend on any axioms
+'Fourier.Grid.grid3375' does not depend on any axioms
+'Fourier.Grid.grid3500' does not depend on any axioms
+'Fourier.Grid.grid3625' does not depend on any axioms
+'Fourier.Grid.grid3750' does not depend on any axioms
+'Fourier.Grid.grid3875' does not depend on any axioms
+'Fourier.Grid.grid4000' does not depend on any axioms
+'Fourier.Grid.grid4125' does not depend on any axioms
+'Fourier.Grid.grid4250' does not depend on any axioms
+'Fourier.Grid.grid4375' does not depend on any axioms
+'Fourier.Grid.grid4500' does not depend on any axioms
+'Fourier.Grid.grid4625' does not depend on any axioms
+'Fourier.Grid.grid4750' does not depend on any axioms
+'Fourier.Grid.grid4875' does not depend on any axioms
+'Fourier.Grid.grid5000' does not depend on any axioms
+'Fourier.Grid.grid5125' does not depend on any axioms
+'Fourier.Grid.grid5250' does not depend on any axioms
+'Fourier.Grid.grid5375' does not depend on any axioms
+'Fourier.Grid.grid5500' does not depend on any axioms
+'Fourier.Grid.grid5625' does not depend on any axioms
+'Fourier.Grid.grid5750' does not depend on any axioms
+'Fourier.Grid.grid5875' does not depend on any axioms
+'Fourier.Grid.grid6000' does not depend on any axioms
+'Fourier.Grid.grid6125' does not depend on any axioms
+'Fourier.Grid.grid6250' does not depend on any axioms
+'Fourier.Grid.grid6375' does not depend on any axioms
+'Fourier.Grid.grid6500' does not depend on any axioms
+'Fourier.Grid.grid6625' does not depend on any axioms
+'Fourier.Grid.grid6750' does not depend on any axioms
+'Fourier.Grid.grid6875' does not depend on any axioms
+'Fourier.Grid.grid7000' does not depend on any axioms
+'Fourier.Grid.grid7125' does not depend on any axioms
+'Fourier.Grid.grid7250' does not depend on any axioms
+'Fourier.Grid.grid7375' does not depend on any axioms
+'Fourier.Grid.grid7500' does not depend on any axioms
+'Fourier.Grid.grid7625' does not depend on any axioms
+'Fourier.Grid.grid7750' does not depend on any axioms
+'Fourier.Grid.grid7875' does not depend on any axioms
+'Fourier.Grid.grid8000' does not depend on any axioms
+'Fourier.Grid.grid8125' does not depend on any axioms
+'Fourier.Grid.grid8250' does not depend on any axioms
+'Fourier.Grid.grid8375' does not depend on any axioms
+'Fourier.Grid.grid8500' does not depend on any axioms
+'Fourier.Grid.grid8625' does not depend on any axioms
+'Fourier.Grid.grid8750' does not depend on any axioms
+'Fourier.Grid.grid8875' does not depend on any axioms
+'Fourier.Grid.grid9000' does not depend on any axioms
+'Fourier.Grid.grid9125' does not depend on any axioms
+'Fourier.Grid.grid9250' does not depend on any axioms
+'Fourier.Grid.grid9375' does not depend on any axioms
+'Fourier.Grid.grid9500' does not depend on any axioms
+'Fourier.Grid.grid9625' does not depend on any axioms
+'Fourier.Grid.grid9750' does not depend on any axioms
+'Fourier.Grid.grid9875' does not depend on any axioms
+'Fourier.Grid.grid10000' does not depend on any axioms
+'Fourier.Grid.grid10125' does not depend on any axioms
+'Fourier.Grid.grid10250' does not depend on any axioms
+'Fourier.Grid.grid10375' does not depend on any axioms
+'Fourier.Grid.grid10500' does not depend on any axioms
+'Fourier.Grid.grid10625' does not depend on any axioms
+'Fourier.Grid.grid10750' does not depend on any axioms
+'Fourier.Grid.grid10875' does not depend on any axioms
+'Fourier.Grid.grid11000' does not depend on any axioms
+'Fourier.Grid.grid11125' does not depend on any axioms
+'Fourier.Grid.grid11250' does not depend on any axioms
+'Fourier.Grid.grid11375' does not depend on any axioms
+'Fourier.Grid.grid11500' does not depend on any axioms
+'Fourier.Grid.grid11625' does not depend on any axioms
+'Fourier.Grid.grid11750' does not depend on any axioms
+'Fourier.Grid.grid11875' does not depend on any axioms
+'Fourier.Grid.grid12000' does not depend on any axioms
+'Fourier.Grid.grid12125' does not depend on any axioms
+'Fourier.Grid.grid12250' does not depend on any axioms
+'Fourier.Grid.grid12375' does not depend on any axioms
+'Fourier.Grid.grid12500' does not depend on any axioms
+'Fourier.Grid.grid12625' does not depend on any axioms
+'Fourier.Grid.grid12750' does not depend on any axioms
+'Fourier.Grid.grid12875' does not depend on any axioms
+'Fourier.Grid.grid13000' does not depend on any axioms
+'Fourier.Grid.grid13125' does not depend on any axioms
+'Fourier.Grid.grid13250' does not depend on any axioms
+'Fourier.Grid.grid13375' does not depend on any axioms
+'Fourier.Grid.grid13500' does not depend on any axioms
+'Fourier.Grid.grid13625' does not depend on any axioms
+'Fourier.Grid.grid13750' does not depend on any axioms
+'Fourier.Grid.grid13875' does not depend on any axioms
+'Fourier.Grid.grid14000' does not depend on any axioms
+'Fourier.Grid.grid14125' does not depend on any axioms
+'Fourier.Grid.grid14250' does not depend on any axioms
+'Fourier.Grid.grid14375' does not depend on any axioms
+'Fourier.Grid.grid14500' does not depend on any axioms
+'Fourier.Grid.grid14625' does not depend on any axioms
+'Fourier.Grid.grid14750' does not depend on any axioms
+'Fourier.Grid.grid14875' does not depend on any axioms
+'Fourier.Grid.grid15000' does not depend on any axioms
+'Fourier.Grid.grid15125' does not depend on any axioms
+'Fourier.Grid.grid15250' does not depend on any axioms
+'Fourier.Grid.grid15375' does not depend on any axioms
+'Fourier.Grid.grid15500' does not depend on any axioms
+'Fourier.Grid.grid15625' does not depend on any axioms
+'Fourier.Grid.grid15750' does not depend on any axioms
+'Fourier.Grid.grid15875' does not depend on any axioms
+'Fourier.Grid.grid16000' does not depend on any axioms
+'Fourier.Grid.checks_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.mul_cos_le_sin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.corrected_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.cos_le_gaussian_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.angle_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.abs_cos_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.abs_cos_le_of_nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.abs_cos_le_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.prod_corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.prod_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.prod_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.prod_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.prod_nonpos_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.distance_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.prod_of_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.prod_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.cos_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.poly_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.score_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.prod_box_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.term_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.sinSeries_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.cosSeries_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.cosSeries_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.sinSeries_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.nonneg_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.signed_cos_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.taylor_18_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.pi_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.fold_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.tickLower_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.of_ticks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.sum_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.moment_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Trig.of_weight_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.loss12_upper' depends on axioms: [propext]
+'Fourier.Grid.loss18_upper' depends on axioms: [propext]
+'Fourier.Grid.loss_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.total_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.no_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.total_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.padded_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.column_total' depends on axioms: [propext, Classical.choice]
+'Fourier.Grid.packed_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.test_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.lut0' does not depend on any axioms
+'Fourier.Grid.lut500' does not depend on any axioms
+'Fourier.Grid.lut1000' does not depend on any axioms
+'Fourier.Grid.lut1500' does not depend on any axioms
+'Fourier.Grid.lut2000' does not depend on any axioms
+'Fourier.Grid.lut2500' does not depend on any axioms
+'Fourier.Grid.lut3000' does not depend on any axioms
+'Fourier.Grid.lut3500' does not depend on any axioms
+'Fourier.Grid.lut4000' does not depend on any axioms
+'Fourier.Grid.lut4500' does not depend on any axioms
+'Fourier.Grid.lut5000' does not depend on any axioms
+'Fourier.Grid.lut5500' does not depend on any axioms
+'Fourier.Grid.lut6000' does not depend on any axioms
+'Fourier.Grid.lut6500' does not depend on any axioms
+'Fourier.Grid.lut7000' does not depend on any axioms
+'Fourier.Grid.lut7500' does not depend on any axioms
+'Fourier.Grid.lut8000' does not depend on any axioms
+'Fourier.Grid.lut8500' does not depend on any axioms
+'Fourier.Grid.lut9000' does not depend on any axioms
+'Fourier.Grid.lut9500' does not depend on any axioms
+'Fourier.Grid.lut10000' does not depend on any axioms
+'Fourier.Grid.lut10500' does not depend on any axioms
+'Fourier.Grid.lut11000' does not depend on any axioms
+'Fourier.Grid.lut11500' does not depend on any axioms
+'Fourier.Grid.lut12000' does not depend on any axioms
+'Fourier.Grid.lut12500' does not depend on any axioms
+'Fourier.Grid.lut13000' does not depend on any axioms
+'Fourier.Grid.lut13500' does not depend on any axioms
+'Fourier.Grid.lut14000' does not depend on any axioms
+'Fourier.Grid.lut14500' does not depend on any axioms
+'Fourier.Grid.lut15000' does not depend on any axioms
+'Fourier.Grid.lut15500' does not depend on any axioms
+'Fourier.Grid.lut16000' does not depend on any axioms
+'Fourier.Poly.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.polynomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.degrees' does not depend on any axioms
+'Fourier.Poly.positive_coefficients' does not depend on any axioms
+'Fourier.Poly.quadratic_moments' does not depend on any axioms
+'Fourier.Poly.total_mass' does not depend on any axioms
+'Books.AnalysisOfBooleanFunctions.regular_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.affine_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.threshold_square' does not depend on any axioms
+'Fourier.Cert.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.gap_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.sum_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.tail_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.head_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.sharp_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.exponent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.rounded_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.digit_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.pack_checked' depends on axioms: [propext]
+'Fourier.BoxBound.first_enough' depends on axioms: [propext, Classical.choice]
+'Fourier.BoxBound.first_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.mixed_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.tag_eq' depends on axioms: [propext]
+'Fourier.Cap.total_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.tail_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.tail_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.cap_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.endSum_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.residual_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.nat_sub_le_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.trial_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cap.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.entry_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.valid_to_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.gather_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.verified000' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified001' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified002' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified003' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified004' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified005' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified006' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified007' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified008' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified009' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified010' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified011' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified012' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified013' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified014' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified015' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified016' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified017' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified018' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified019' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified020' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified021' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified022' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified023' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified024' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified025' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified026' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified027' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified028' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified029' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified030' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified031' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified032' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified033' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified034' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified035' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified036' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified037' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified038' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified039' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified040' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified041' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified042' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified043' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified044' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified045' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified046' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified047' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified048' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified049' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified050' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified051' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified052' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified053' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified054' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified055' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified056' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified057' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified058' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified059' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified060' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified061' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified062' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified063' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified064' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified065' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified066' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified067' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified068' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified069' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified070' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified071' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified072' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified073' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified074' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified075' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified076' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified077' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified078' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified079' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified080' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified081' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified082' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified083' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified084' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified085' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified086' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.verified087' depends on axioms: [propext, Classical.choice]
+'Fourier.Batch.gathered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.join_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.every_item' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.product_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.size_certificate' does not depend on any axioms
+'Fourier.Cert.leaf_count' does not depend on any axioms
+'Fourier.Cert.valid_splits' does not depend on any axioms
+'Fourier.Cert.certificate_tally' does not depend on any axioms
+'Fourier.Cert.certificate_sound' depends on axioms: [propext]
+'Fourier.Cert.histogram' does not depend on any axioms
+'Fourier.Cert.frequency_count' depends on axioms: [propext, Classical.choice]
+'Fourier.Cert.checked_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Lookup.checked_pages' does not depend on any axioms
+'Fourier.Lookup.checked_rows' does not depend on any axioms
+'Fourier.Lookup.raw_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Lookup.raw_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Lookup.cap_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Radial.far_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Radial.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Radial.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.prefix_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.prefix_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.box_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.box_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.real_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.wellFormed_depth' depends on axioms: [propext]
+'Fourier.Cert.real_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.real_tree_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.real_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Regular.enough_regular' depends on axioms: [propext, Classical.choice]
+'Fourier.Regular.digit_lt' depends on axioms: [propext]
+'Fourier.Regular.rounded_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Regular.exponent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Regular.product_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Regular.digit_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Regular.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Regular.regular_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.sharp_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.sharp_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.box_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.bound_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.cosUp_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.cosUp_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.cosUp_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.prod_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.product_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.rounded_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.rounded_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.lows_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.lows_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.lows_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.small_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.small_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.small_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.gauss_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.scaled_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.scaled_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.zero_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.digit_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.near_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.test_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.batch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.span_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.span_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.test_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.testLabel_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.sweep_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.sqSum_mono' does not depend on any axioms
+'Fourier.Cert.fits_active' depends on axioms: [propext]
+'Fourier.Cert.tree_sound' depends on axioms: [propext]
+'Fourier.Window.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Cert.arithmetic_ok' depends on axioms: [propext, Classical.choice]
+'Fourier.Cert.discharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.reduce_to_two_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.goal1261' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.degree_1_weight_1261_2000' depends on axioms: [propext, Classical.choice, Quot.sound]

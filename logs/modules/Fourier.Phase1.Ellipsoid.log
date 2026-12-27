@@ -1,0 +1,8 @@
+✔ [4565/4855] Built Fourier.Phase1.Ellipsoid (1.4s)
+
+'Fourier.Blocks.ellipsoid_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.ellipsoid_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.ellipsoid_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.slice_of_ellipsoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.ellipsoid_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.slice_of_block_sums' depends on axioms: [propext, Classical.choice, Quot.sound]

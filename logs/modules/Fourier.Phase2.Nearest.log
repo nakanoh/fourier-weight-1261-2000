@@ -1,0 +1,11 @@
+✔ [4575/4855] Built Fourier.Phase2.Nearest (1.4s)
+
+'Fourier.Nearest.card_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.as_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.firstN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.label_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.label_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.label_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.finite_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.tail_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Nearest.prod_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
