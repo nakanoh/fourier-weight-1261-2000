@@ -1,16 +1,18 @@
-# 全次元の一次以下フーリエ重みの下界 1261/2000
+[日本語 README](README.ja.md)
 
-任意の次元で、実アフィン形式の符号を取る関数 $f$ に対し、独立な一様符号 $x_i$ を用いて
+# A lower bound of 1261/2000 for Fourier weight up to degree one in every dimension
+
+Let $f$ be the sign of a real affine form in any dimension, and let $x_i$ be independent uniform random signs. We proved the inequality
 
 $$
 W^{\le 1}(f)=(\mathbb E f)^2+\sum_i(\mathbb E[x_i f])^2\ \ge\ \frac{1261}{2000}=0.6305
 $$
 
-を Lean 4 で証明しました。アフィン形式がゼロになる点の値は一律に $+1$ です。次元の下限、係数の正則性、零点がないことを仮定しません。$2/\pi$ 予想および先行記録の優先性はこの証明の対象外です。
+in Lean 4, with the sign set to $+1$ wherever the affine form vanishes. We impose no lower bound on the dimension, require no regularity of the coefficients, and allow zeros of the affine form. The $2/\pi$ conjecture and questions of priority for earlier records are outside the scope of this proof.
 
-## 最終定理と確認方法
+## Final theorem and how to check it
 
-`Fourier.lean` の名前空間は `Books.AnalysisOfBooleanFunctions` です。大文字の `Goal1261` は前版から変わらない命題の定義で、小文字の `goal1261` がその証明です。
+The namespace in `Fourier.lean` is `Books.AnalysisOfBooleanFunctions`. The uppercase `Goal1261` defines the proposition, unchanged from the previous version. The lowercase `goal1261` is its proof.
 
 ```lean
 theorem goal1261 : Goal1261 :=
@@ -20,24 +22,24 @@ theorem degree_1_weight_1261_2000 {n : ℕ} (f : (Fin n → ZMod 2) → ℝ) (hf
     1261 / 2000 ≤ fourierWeightLE 1 f := goal1261 f hf
 ```
 
-| 確認箇所 | 証明した内容 |
+| File to check | What it proves |
 |---|---|
-| `Fourier/Phase1/Complete.lean` | `all_ties` が全309行を扱い、`slice_control` が第1の条件を満たします。 |
-| `Fourier/Phase3/Complete.lean` | `Batch.gathered` で元の木と検証した入力列を照合し、`product_control` が第2の条件を満たします。 |
-| `Fourier/Reduction.lean` | 前版の `Fourier.lean` とバイト一致する還元定理です。 |
-| `Statements.lean` | 上記の型と最終証明項を表示し、末尾で関数の定義と二乗和を展開した式も直接型検査します。 |
+| `Fourier/Phase1/Complete.lean` | `all_ties` handles all 309 rows, and `slice_control` establishes condition 1. |
+| `Fourier/Phase3/Complete.lean` | `Batch.gathered` matches the verified input sequence against the original tree, and `product_control` establishes condition 2. |
+| `Fourier/Reduction.lean` | The reduction theorem. This file is byte-for-byte identical to `Fourier.lean` in the previous version. |
+| `Statements.lean` | Displays the types above and the final proof term. At the end it also directly type-checks the expression with the function definition and sum of squares expanded. |
 
-前版の50個の下位モジュールはすべて保存しました。`logs/continuity.log` に各ファイルの照合結果があります。下位モジュール中の「後で証明する」というコメントや `Remaining`、`unverified` は還元途中の命題を指します。最終定理に残る未証明条件はありません。
+We preserved all 50 lower-level modules from the previous version. `logs/continuity.log` records the comparison for each file. Comments in those modules about proving something later, as well as `Remaining` and `unverified`, refer to intermediate propositions in the reduction. The final theorem has no outstanding proof obligations.
 
-## 定義と入力
+## Definitions and input
 
-[Google DeepMind の Degree1Weight.lean](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Books/AnalysisOfBooleanFunctions/Degree1Weight.lean) の main で参照したファイルの Git blob は `8e4c53ea6c347b62cc486a11804256ff96536947` です。`Fourier/Phase1/Cube.lean` に `fourierCoeff`、`fourierWeightLE`、`IsLTF` を同じ名前空間で収録しました。`Cube (Fin n)` は Fin n から ZMod 2 への関数型の略記です。上流プロジェクトの import や比較ツールの実行は行っていません。`weight_eq` が、空集合と一元集合による定義を平均と一次相関の二乗和に書き換えます。
+The version of [Google DeepMind's Degree1Weight.lean](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Books/AnalysisOfBooleanFunctions/Degree1Weight.lean) consulted on the main branch has Git blob ID `8e4c53ea6c347b62cc486a11804256ff96536947`. In `Fourier/Phase1/Cube.lean` we included `fourierCoeff`, `fourierWeightLE`, and `IsLTF` under the same namespace. `Cube (Fin n)` abbreviates the type of functions from Fin n to ZMod 2. We did not import the upstream project or run the comparison tool. `weight_eq` rewrites the definition in terms of the empty set and singletons as the squared mean plus the sum of the squared first-order correlations.
 
-入力は `data/fourier_certificate.json`、77,208 バイトです。SHA-256 は `fd950509815f9920df719758b67e36f77c895c76e30f1852127c219dead971fb` です。最上位は `weights`、`scores`、`tree` です。葉はすべて null です。どの多項式と周波数別上界を使うかという情報は含まれていないため、候補を再計算しました。
+The input file `data/fourier_certificate.json` is 77,208 bytes long. Its SHA-256 is `fd950509815f9920df719758b67e36f77c895c76e30f1852127c219dead971fb`. The top-level keys are `weights`, `scores`, and `tree`. All leaves are null. The input does not specify which polynomials and per-frequency upper bounds to use, so we recomputed the candidates.
 
-## ビルドと監査
+## Build and audit
 
-Lean 4.37.0、Mathlib v4.37.0 を使います。Mathlib のリビジョンは `lake-manifest.json` の `b19a33db3379b26e9dd8e640ee93c4f0548fca0a` です。Elan が使える環境でリポジトリ直下から実行します。
+The project uses Lean 4.37.0 and Mathlib v4.37.0. The Mathlib revision recorded in `lake-manifest.json` is `b19a33db3379b26e9dd8e640ee93c4f0548fca0a`. With Elan available, run the following commands from the repository root.
 
 ```sh
 lake exe cache get
@@ -46,7 +48,7 @@ lake env lean Statements.lean
 lake env lean Audit.lean
 ```
 
-ビルドは同梱の Lean ソースを使用します。Python は不要です。メモリに制約があれば並列数を1または2に設定できます。以下は Python 3.10 以降の標準ライブラリを使う任意の監査手順です。ビルド時間も再計測する場合は、プロジェクトのビルドキャッシュがない展開直後に通常の `lake build` の代わりに1行目を実行します。
+The build uses the included Lean sources and requires no Python. If memory is limited, you can set the thread count to 1 or 2. The following optional audit steps use the standard library of Python 3.10 or later. To measure the build time again, run line 1 in place of the usual `lake build` immediately after unpacking the project, before it has a build cache.
 
 ```sh
 LEAN_NUM_THREADS=3 python3 scripts/measure.py > logs/build.log 2>&1
@@ -55,69 +57,69 @@ python3 scripts/module_logs.py
 python3 scripts/reproduce.py
 ```
 
-`module_logs.py` は全モジュールのビルド行を含むログを使います。差分ビルドのログでは全件を抽出できません。`reproduce.py` は一時ディレクトリで整数証明書と接続部を再生成し、102個の Lean ファイルをバイト比較します。探索用の `witnesses.py` には浮動小数点演算があり、異なる環境では候補の丸めが変わる可能性があります。配布済みの整数候補と補助データは Lean が検査し、Python の計算結果を証明の仮定には使いません。
+`module_logs.py` requires a log containing build lines for every module. An incremental build log does not provide all the entries. `reproduce.py` regenerates the integer certificates and the code connecting them to the proof in a temporary directory, then compares 102 Lean files byte for byte. The search script `witnesses.py` uses floating-point arithmetic, so rounding of candidates may vary across environments. Lean checks the distributed integer candidates and auxiliary data. The proof does not take the results of Python computations as assumptions.
 
-### 今回の検証記録
+### Verification record for this version
 
-| 項目 | 結果 |
+| Item | Result |
 |---|---|
-| `lake build` | 自作180モジュールを空のプロジェクトキャッシュから再ビルド。終了コード0、エラー0件、警告0件 |
-| 計測 | 3並列、実時間339.554秒、単一プロセス最大RSS 2,277,140 KiB（約2.17 GiB） |
-| `#print axioms` | 公開833件、非公開37件、計870件。178件は公理依存なし、ほか692件は標準3公理の部分集合のみ |
-| 最終定理と主要補題 | `goal1261`、`degree_1_weight_1261_2000`、`slice_control`、`product_control` はいずれも `propext`、`Classical.choice`、`Quot.sound` のみ |
-| 禁止トークン | `Audit.lean`、`Statements.lean` を含む182ファイルで0件 |
+| `lake build` | Rebuilt all 180 project modules from an empty project cache. Exit code 0, 0 errors, 0 warnings |
+| Measurements | 3 threads, 339.554 seconds of wall time, peak RSS for a single process of 2,277,140 KiB (about 2.17 GiB) |
+| `#print axioms` | 833 public and 37 private declarations, 870 in total. Of these, 178 depend on no axioms and the remaining 692 depend only on a subset of the 3 standard axioms |
+| Final theorems and key lemmas | `goal1261`, `degree_1_weight_1261_2000`, `slice_control`, and `product_control` each depend only on `propext`, `Classical.choice`, and `Quot.sound` |
+| Forbidden tokens | 182 files scanned, including `Audit.lean` and `Statements.lean`, with 0 occurrences |
 
-試行時の4並列・62チャンク構成では負荷の高い4チャンクが終了コード137で停止しました。これらは2並列で成功し、最終版では処理量に応じて88チャンクに分割しました。上の計測値は最終構成で1回の `lake build` を通した結果です。依存の準備、監査、生成スクリプトの実行時間は含みません。
+In a trial with 4 threads and 62 chunks, 4 computationally demanding chunks stopped with exit code 137. They succeeded with 2 threads. For the final version, we divided the work into 88 chunks according to workload. The measurements above cover 1 run of `lake build` with the final configuration. They exclude dependency setup, audits, and generation scripts.
 
-- `logs/build.log` と `logs/modules/` に一括ビルドの全出力とモジュールごとの記録があります。Linux の `ru_maxrss` は個別プロセスの最大 RSS です。併記したプロセス群の RSS 合計は100ミリ秒間隔の標本で、共有領域を重複計上します。
-- `logs/axioms.log` は公開・非公開の全定理と補題の依存を収録します。`logs/statements.log` の末尾では主要宣言を再確認しています。`logs/summary.log` と `logs/tokens.log` は集計です。
-- `logs/replay.log` は Lean 同梱の `leanchecker` で `Fourier.Phase1.Complete`、`Fourier.Reduction`、`Fourier.Phase3.Complete` の3モジュールを順番に再検査した記録です。各モジュールの import 済み環境から新しい宣言を再検査しています。
-- `logs/regenerate.log` は JSON と再生成結果の照合記録です。候補の探索をやり直しても、元の多項式の選択や周波数ごとの値を変更する必要はありませんでした。
-- 検証機では既存の Lean、Mathlib および推移的依存のキャッシュを利用しました。配布物は環境固有のパス設定とキャッシュを含みません。ネットワークからの依存の新規取得は検証していません。
+- `logs/build.log` and `logs/modules/` contain the full output of the combined build and the individual module records. On Linux, `ru_maxrss` gives the maximum RSS for an individual process. The accompanying sum of RSS across the process group was sampled at 100-millisecond intervals and counts shared regions more than once.
+- `logs/axioms.log` records the dependencies of all public and private theorems and lemmas. The end of `logs/statements.log` rechecks the key declarations. `logs/summary.log` and `logs/tokens.log` contain summaries.
+- `logs/replay.log` records how the `leanchecker` bundled with Lean rechecked `Fourier.Phase1.Complete`, `Fourier.Reduction`, and `Fourier.Phase3.Complete` in sequence, for a total of 3 modules. For each module, the checker rechecks the new declarations starting from the environment provided by its imports.
+- `logs/regenerate.log` records the comparison of the JSON with the regenerated results. Rerunning the candidate search required no changes to the original polynomial choices or per-frequency values.
+- The verification machine used existing caches for Lean, Mathlib, and transitive dependencies. The distribution excludes environment-specific path settings and caches. We did not test fetching dependencies from scratch over the network.
 
-## Phase 1　正規化とブロック評価
+## Phase 1. Normalization and block estimates
 
-`Normalize` で有限個の零点の扱いを保存する正の微小シフトを構成し、独立符号を追加して定数項を一次相関に含めます。符号反転と座標の並べ替え、ノルムの正規化、零追加を行い、反例があれば次元144以上の降順非負単位ベクトルを得ます。`Bad.bounds` は各 $i$ について
+`Normalize` constructs a small positive shift that preserves the treatment of the finitely many zeros. It adds an independent sign to incorporate the constant term into the first-order correlations. By flipping signs, permuting coordinates, normalizing the norm, and padding with zeros, we obtain from any counterexample a nonnegative unit vector with coordinates in nonincreasing order in dimension at least 144. For each $i$, `Bad.bounds` gives
 
 $$
 a_i\le F(a)\le \sqrt{\sum_j \operatorname{corr}(g,j)^2}
 < \sqrt{1261/2000}<4/5
 $$
 
-を与えます。`Khintchine` は立方体の偶関数の分散評価を用いて一次絶対モーメントの下界を証明します。`PairCut.reduce_pair` は零追加前の次元による帰納法で先頭2項の和が 1.182 未満のケースに還元します。`Quad.prefix4` はその条件下で先頭4項の和が 1.842 未満であることを証明します。
+`Khintchine` proves a lower bound for the first absolute moment using a variance bound for even functions on the cube. By induction on the dimension before zero padding, `PairCut.reduce_pair` reduces the problem to the case where the sum of the first 2 entries is less than 1.182. Under this condition, `Quad.prefix4` proves that the sum of the first 4 entries is less than 1.842.
 
-`Projection.project` は、方向 $\nu$ に対する支持関数の評価が与えられたとき、$0\le C\le a\cdot\nu$ に対して必要な射影不等式を与えます。`project_moments` は同点集合の項と非同点での偏りを明示します。
+Given a support function estimate in the direction $\nu$, `Projection.project` gives the required projection inequality for $0\le C\le a\cdot\nu$. `project_moments` makes explicit the term on the tie set and the bias away from ties.
 
-`BlocksData`、`BlocksCoverage`、`BlocksReal` は全309行の対象範囲、厳密な有理数判定、実数のしきい値不等式を検証します。`BlockDist`、`BlockMoment`、`HeavyMoment`、`Symmetry`、`Tie` で二項分布と符号の交換対称性を用いて、$F(\nu)$ と符号付き線形項を実際の立方体上の期待値として証明します。$\nu$ は先頭 $h$ 成分が2、次の $k$ 成分が1、残りが0です。$d=4h+k$、$C=c/10^6$ です。
+`BlocksData`, `BlocksCoverage`, and `BlocksReal` verify coverage, exact rational tests, and real threshold inequalities for all 309 rows. Using the binomial distribution and exchangeability of the signs, `BlockDist`, `BlockMoment`, `HeavyMoment`, `Symmetry`, and `Tie` establish that $F(\nu)$ and the signed linear term are expectations on the cube itself. The vector $\nu$ has its first $h$ entries equal to 2, its next $k$ entries equal to 1, and the rest equal to 0. We have $d=4h+k$ and $C=c/10^6$.
 
-### 同点集合の下界
+### Lower bound on the tie set
 
-$A=a\cdot\nu$、$B$ を符号付き線形項 `blockLinear`、$S^2$ を `Row.scoreSq` とします。`Fourier.all_ties` は $\sum a_i^2=1$、行の所属、$h+k\le m$ だけから以下の `Blocks.TieBound` を示します。
+Let $A=a\cdot\nu$, let $B$ be the signed linear term `blockLinear`, and let $S^2$ be `Row.scoreSq`. From only $\sum a_i^2=1$, membership of the row in the table, and $h+k\le m$, `Fourier.all_ties` proves the following `Blocks.TieBound`.
 
 $$
 \frac{A F(\nu)}d-B+\sqrt{1-A^2/d}\, S
 \le \mathbb E\left[\mathbf 1_{\nu\cdot x=0}\,|a\cdot x|\right].
 $$
 
-| 行の型 | 件数 | 証明の要点 |
+| Row type | Count | Key proof steps |
 |---|---:|---|
-| $e=-1$ | 28 | `one_heavy_tie` が2座標を除いた平衡集合の評価を使用 |
-| $h=0$ | 70 | `zero_tie` が平衡集合の評価と線形項の相殺を使用 |
-| $e>0$ | 186 | `Match.positive` が反対符号の組の置換、独立符号の Khintchine 不等式、ノルムの凸性を使用 |
-| $e=-2$ | 11 | `two_heavy_tie` が重い2符号の和が0の場合と絶対値が2の場合を分離し、平衡集合と条件付き平均を使用 |
-| $k=2$ | 14 | 前版の `two_slice` と `tie_iff` を適用 |
+| $e=-1$ | 28 | `one_heavy_tie` uses the balanced-set estimate after removing 2 coordinates |
+| $h=0$ | 70 | `zero_tie` uses the balanced-set estimate and cancellation of the linear term |
+| $e>0$ | 186 | `Match.positive` uses permutations of opposite-sign pairs, the Khintchine inequality for independent signs, and convexity of the norm |
+| $e=-2$ | 11 | `two_heavy_tie` distinguishes whether the sum of the 2 heavy signs is 0 or has absolute value 2, then uses the balanced set and conditional means |
+| $k=2$ | 14 | Applies `two_slice` and `tie_iff` from the previous version |
 
-共通部分は `Balance.even_gap` と `Balance.balanced` です。平衡集合の座標交換と独立な尾部符号の反転から作ったラプラシアンに対し、全符号反転で不変な関数の分散を定数 $4(k-1)$ で評価します。絶対値によるエネルギーの減少を用いると、中心化した二乗和 $V(c)=\sum c_i^2-(\sum c_i)^2/k$、尾部 $t$、定数項 $s$ について、平衡集合での条件付き絶対平均は
+The common ingredients are `Balance.even_gap` and `Balance.balanced`. We construct a Laplacian from coordinate swaps on the balanced set and flips of independent tail signs. For this Laplacian, we bound the variance of functions invariant under simultaneous reversal of all signs with constant $4(k-1)$. Taking absolute values cannot increase the energy. Using this fact, for the centered sum of squares $V(c)=\sum c_i^2-(\sum c_i)^2/k$, tail $t$, and constant term $s$, we obtain the following lower bound on the conditional mean absolute value on the balanced set.
 
 $$
 \sqrt{\frac{k(k-2)}{2(k-1)^2}V(c)+\frac{\|t\|^2+s^2}2}
 $$
 
-以上です。Lean の式では両辺に平衡集合の確率を掛けています。
+In the Lean expression, both sides are multiplied by the probability of the balanced set.
 
-### $e=-1$ の半径
+### Radius for $e=-1$
 
-全28行で $h=1$、偶数 $k\ge6$ です。軽い符号の和が $\pm2$ になるため、多数側の異なる2座標を順序付きで取り除くと、残る $k-2$ 座標は平衡になります。同じ符号列を数える重複度は $k(k+2)/4$ です。`Omit.omit_two` と `Omit.shifted` がこの平均と射影評価を組み合わせます。$p=\Pr[\nu\cdot x=0]$、$D$ を重い係数から軽い係数の平均の2倍を引いた値とすると、同点集合の寄与は
+All 28 rows have $h=1$ and even $k\ge6$. The light signs sum to $\pm2$, so removing 2 distinct coordinates carrying the majority sign in a specified order leaves the remaining $k-2$ coordinates balanced. Each sign sequence is counted with multiplicity $k(k+2)/4$. The lemmas `Omit.omit_two` and `Omit.shifted` combine this averaging with the projection estimate. Let $p=\Pr[\nu\cdot x=0]$, and let $D$ be the heavy coefficient minus 2 times the mean of the light coefficients. The contribution of the tie set is at least
 
 $$
 p\sqrt{\frac{\alpha_k^2 V(c)+(k-2)D^2/k+\|t\|^2}2},
@@ -125,64 +127,64 @@ p\sqrt{\frac{\alpha_k^2 V(c)+(k-2)D^2/k+\|t\|^2}2},
 \alpha_k=\frac{\sqrt{(k-2)(k-4)}+2\sqrt{k-2}/k}{k-1}
 $$
 
-以上です。対比成分に現れる $(k-2)/k$ が元の `Row.radiusSq` の補正係数です。`Blocks.shift_radius` は $\sqrt{k-4}$ の千分の一単位の切り下げを検証し、$\mathrm{ellSq}\le p^2\alpha_k^2/2$ を導きます。従って `Row.ellSq` も元のまま使えます。
+The factor $(k-2)/k$ in the contrast component is the correction factor in the original `Row.radiusSq`. The lemma `Blocks.shift_radius` verifies the rounding of $\sqrt{k-4}$ down to the nearest thousandth and derives $\mathrm{ellSq}\le p^2\alpha_k^2/2$. This also allows us to use `Row.ellSq` unchanged.
 
-## Phase 2　余弦多項式と積
+## Phase 2. Cosine polynomials and products
 
-`Fourier.Poly.polynomial_bound` は、次数 24、30、36、40、46、54、60 の全7行について、すべての実数 $y$ で次を証明します。
+For degrees 24, 30, 36, 40, 46, 54, and 60, `Fourier.Poly.polynomial_bound` proves the following inequality for all 7 rows and every real $y$.
 
 $$
 \sum_{j=1}^{d} c_j\bigl(1-\cos(\pi j y/5)\bigr)\le |y|+6\cdot10^{-7}.
 $$
 
-係数は JSON の整数を $10^9$ で割ったものです。区間 $[0,5]$ の 16,001 端点を4モジュールに分け、7行分の 112,007 評価をカーネルで確認しました。36ビットずつの表を整数計算と照合し、7行の同時計算で桁上がりが起きないことを `Unpack` で証明しました。端点の誤差は $10^{-7}$、幅 $1/3200$ での補間には二階の剰余評価を使います。`Trig.pi_interval` は余弦の零点を Taylor 評価で挟み、$3.14159265358\le\pi\le3.14159265360$ を導きます。指定の Machin 公式は使用していません。端点の余弦には18次と12次の片側評価を使用します。
+The coefficients are the integers from the JSON divided by $10^9$. For the interval $[0,5]$, we divided the 16,001 endpoints among 4 modules. Across the 7 rows, we checked all 112,007 evaluations in the kernel. We checked the table in 36-bit fields against integer calculations and proved in `Unpack` that no carries occur between fields when computing the 7 rows simultaneously. The endpoint error is $10^{-7}$. Interpolation over intervals of width $1/3200$ uses a second-order remainder bound. The lemma `Trig.pi_interval` brackets a zero of the cosine using Taylor bounds and derives $3.14159265358\le\pi\le3.14159265360$. We did not use the specified Machin formula. The cosine values at the endpoints use one-sided bounds of degrees 18 and 12.
 
-`Characteristic` は独立符号の期待値を余弦積に変換します。`Regular` は正規化後の全係数が $5/42$ 以下のとき、次数40の行を使って一括評価します。それ以外では正規化ベクトルに対するブロック評価と以下の有限木を使用します。
+`Characteristic` converts the expectation over independent signs into a product of cosines. When all normalized coefficients are at most $5/42$, `Regular` handles the entire case with the degree-40 row. Otherwise we use the block estimates for the normalized vector and the finite tree described below.
 
-## Phase 3　有限木から実係数上の評価まで
+## Phase 3. From the finite tree to bounds for real coefficients
 
-`Tree` と `Data` は前順走査の8,369節点を読み替えた木を検証します。負の軸番号 −1 は次の座標の導入、非負の番号は既存の座標の分割として実装しました。しきい値は百万分の一単位です。`Fourier.Cert.real_tree_sound` では、実係数を丸めず、分割境界で少なくとも一方の子の閉区間に係数が入ることを証明します。
+`Tree` and `Data` verify the tree reconstructed from 8,369 nodes in preorder. The negative axis index −1 introduces the next coordinate, and each nonnegative index splits an existing coordinate. Thresholds are in units of one millionth. Without rounding the real coefficients, `Fourier.Cert.real_tree_sound` proves that at a split boundary the coefficient lies in the closed interval of at least one child.
 
-| 葉の分類 | 件数 | 検証結果 |
+| Leaf classification | Count | Verification result |
 |---|---:|---|
-| 先頭2項の下限 | 47 | 反例の条件と矛盾 |
-| 先頭4項の下限 | 157 | 同上 |
-| 二乗和の超過 | 49 | 単位ノルムと矛盾 |
-| 上下端の逆転 | 4 | 区間に実数が入らない |
-| 余弦積による評価 | 3,928 | 木との対応、加重和、実係数上の積の評価を全件検証 |
-| 合計 | 4,185 | 節点数、葉数、分岐条件、分類を検証 |
+| Lower bound on the first 2 entries | 47 | Contradicts the conditions for a counterexample |
+| Lower bound on the first 4 entries | 157 | Same contradiction |
+| Excess sum of squares | 49 | Contradicts the unit norm |
+| Reversed endpoints | 4 | No real number lies in the interval |
+| Cosine product bound | 3,928 | Verified correspondence with the tree, the weighted sum, and the product bound for real coefficients in every case |
+| Total | 4,185 | Verified node and leaf counts, branching conditions, and classification |
 
-候補の次数別の件数は順に 1,189、1,641、675、343、64、11、5 です。`Fourier.Cert.frequency_count` がこの候補での周波数別項数の合計 119,624 を検証します。各整数 $v$ は基数 100,000,001 で各周波数の候補値 $D_j$ を格納します。`arithmetic_ok` が全件の形状と
+The counts of candidates by degree, in order, are 1,189, 1,641, 675, 343, 64, 11, and 5. The theorem `Fourier.Cert.frequency_count` verifies that these candidates give a total of 119,624 frequency terms. Each integer $v$ encodes the candidate values $D_j$ for individual frequencies in base 100,000,001. The check `arithmetic_ok` verifies the structure of every entry and the inequality
 
 $$
 \sum_j (10^9 c_j) D_j \ge 79\,404\,160\,000\,000\,000
 $$
 
-を確認します。正規化とブロック上界などの `Batch.Ready` の条件を満たし、各箱に入る実係数に対して `Batch.every_item` が証明する不等式は
+For real coefficients in each box satisfying the `Batch.Ready` conditions, including normalization and block upper bounds, `Batch.every_item` proves
 
 $$
 D_j \le 10^8\left(1-\prod_i\cos(\pi j a_i/5)\right)
 $$
 
-です。`Poly.F_large` が $F(a)\ge0.7940416-0.0000006=0.794041>\sqrt{1261/2000}$ を導くため、正規化された反例は存在しません。
+The lemma `Poly.F_large` yields $F(a)\ge0.7940416-0.0000006=0.794041>\sqrt{1261/2000}$, ruling out any normalized counterexample.
 
-### 周波数ごとの検証
+### Verification by frequency
 
-前版の `BoxBound.digit` だけでは119,624項のうち117,171項が残っていました。今回は全項を改めて判定しました。以下の件数は補助スクリプトによる内訳で、合計項数と各項の不等式は Lean の証明です。
+In the previous version, applying `BoxBound.digit` alone to the 119,624 terms left 117,171 unresolved. We checked every term afresh. The breakdown below comes from an auxiliary script. Lean proves the total number of terms and the inequality for every term.
 
-| 使った評価 | 項数 | 主な宣言 |
+| Bound used | Terms | Main declarations |
 |---|---:|---|
-| 候補値が0 | 45 | `Batch.zero_digit` |
-| 小角の単調性 | 17,892 | `Trig.prod_small`、`Sharp.small_sound` |
-| 区間から整数までの距離と尾部 | 48,190 | `Sharp.sharp_box`、`Sharp.bound_sound` |
-| 最近整数ベクトル | 53,497 | `Nearest.bounded_label`、`Batch.near_sound` |
+| Candidate value of 0 | 45 | `Batch.zero_digit` |
+| Monotonicity for small angles | 17,892 | `Trig.prod_small`, `Sharp.small_sound` |
+| Distance from an interval to the integers and a tail bound | 48,190 | `Sharp.sharp_box`, `Sharp.bound_sound` |
+| Nearest integer vector | 53,497 | `Nearest.bounded_label`, `Batch.near_sound` |
 
-一般の区間評価には、`BoxBound.sharp_product` の尾部の傾きを百万分の一単位から $10^{-12}$ 単位に細かくした `Sharp.sharp_box` を証明して使用しました。余弦は12次の片側 Taylor 評価で $10^{12}$ 倍し、指数関数は $10^{16}$ 倍した固定小数点で25回の二乗を上向きに丸めます。積を取った後で整数の上界に直します。
+For the general interval bound, we refined the tail slope in `BoxBound.sharp_product` from units of one millionth to units of $10^{-12}$. We proved and used this refined estimate in `Sharp.sharp_box`. We use a one-sided Taylor bound of degree 12 for the cosine, scaled by $10^{12}$. For the exponential, we use fixed-point arithmetic scaled by $10^{16}$ and round upward at each of 25 squarings. We convert the result to an integer upper bound after taking the product.
 
-最近整数の場合、積が正なら半整数での同点が起きず、1の個数 $k$ は偶数です。$d=4h+k>144$ は一括評価します。残りは `Window.sound` が $h$ と $h+k$ を、`Radial.sound` が $d$ を制限します。`Batch.sweep_sound` が必要なすべての組を覆うことを示します。延べ373,132組のうち315,932組はブロック表等、49,842組は上端の和、7,358組は $d\le24$ で `Trig.score_cauchy` に正の試行尺度を渡す評価です。
+In the nearest-integer case, a positive product rules out ties at half-integers and implies that the number of 1s, $k$, is even. We handle $d=4h+k>144$ in a single estimate. For the remaining cases, `Window.sound` restricts $h$ and $h+k$, and `Radial.sound` restricts $d$. The lemma `Batch.sweep_sound` establishes coverage of all required combinations. Of the 373,132 combinations counted with multiplicity, 315,932 use the block table and related estimates, 49,842 use the sum of the upper endpoints, and 7,358 use a bound for $d\le24$ that passes a positive trial scale to `Trig.score_cauchy`.
 
-### 全葉との接続
+### Connecting the estimates to all leaves
 
-`Chunks/Chunk000.lean` から `Chunk087.lean` までで各入力と補助整数を `decide +kernel` により検証します。先頭24モジュールが各16葉、次の16モジュールが各32葉、その後47モジュールが各64葉、最後が24葉です。`Batch.batch_sound` が判定結果から実数上の不等式を導きます。`Batch.gathered` は元の木、区間、多項式の行と候補整数から復元した入力列が各モジュールの入力列を連結したものと等しいことを検証します。`Batch.gather_sound` が元の木上の条件に戻すことで、`Fourier.product_control` を得ます。
+The files `Chunks/Chunk000.lean` through `Chunk087.lean` use `decide +kernel` to verify each input and its auxiliary integers. The first 24 modules cover 16 leaves each, the next 16 modules cover 32 each, the following 47 modules cover 64 each, and the last covers 24 leaves. The theorem `Batch.batch_sound` derives the inequalities over the reals from the checks. The theorem `Batch.gathered` verifies that the input sequence reconstructed from the original tree, intervals, polynomial rows, and candidate integers equals the concatenation of the input sequences from the individual modules. The theorem `Batch.gather_sound` transfers the result back to the condition on the original tree, giving `Fourier.product_control`.
 
-`logs/leaf-diagnostics.csv` には全葉の前順走査番号と初期の箱評価、`logs/products.csv` には余弦評価を使う葉だけを同じ順で並べた内訳を収録しました。前者の `class` が `products` の行と後者を順に対応させてください。葉と積評価の番号は1始まり、多項式とチャンクの番号は0始まりです。`integer_excess` は整数加重和と判定しきい値の差です。
+The file `logs/leaf-diagnostics.csv` lists the preorder index and initial box estimate for every leaf. The file `logs/products.csv` gives a breakdown in the same order for just the leaves using cosine estimates. Match the rows whose `class` is `products` in the first file to the rows of the second file in order. Leaf and product indices start at 1. Polynomial and chunk indices start at 0. The field `integer_excess` is the difference between the integer weighted sum and the test threshold.
