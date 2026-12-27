@@ -1,0 +1,7 @@
+✔ [4835/4855] Built Fourier.Phase1.TwoHeavyMean (1.6s)
+
+'Fourier.Blocks.level_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.tail_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.level_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.two_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.two_full' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+✔ [4511/4855] Built Fourier.Phase1.PairReduction (1.1s)
+
+'Fourier.PairCut.normalize_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.pad_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.strict_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.strict_from_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.PairCut.reduce_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

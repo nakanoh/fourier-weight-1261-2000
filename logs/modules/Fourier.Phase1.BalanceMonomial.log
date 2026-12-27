@@ -1,0 +1,12 @@
+✔ [4592/4855] Built Fourier.Phase1.BalanceMonomial (1.2s)
+
+'Fourier.Balance.word_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.word_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.word_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.word_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.cross_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.head_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.word_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.tail_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]

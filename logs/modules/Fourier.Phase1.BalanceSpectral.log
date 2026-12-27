@@ -1,0 +1,13 @@
+✔ [4561/4855] Built Fourier.Phase1.BalanceSpectral (1.3s)
+
+'Fourier.Balance.Span.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Span.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Span.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Span.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Span.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Mode.zero_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.Span.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.bil_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.bil_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.ImageGap.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Balance.gap' depends on axioms: [propext, Classical.choice, Quot.sound]

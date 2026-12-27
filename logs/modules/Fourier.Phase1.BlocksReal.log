@@ -1,0 +1,10 @@
+✔ [4527/4855] Built Fourier.Phase1.BlocksReal (1.2s)
+
+'Fourier.Blocks.fac_eq' does not depend on any axioms
+'Fourier.Blocks.binom_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.series_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.meets_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.row_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.row_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.block_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.contrast_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

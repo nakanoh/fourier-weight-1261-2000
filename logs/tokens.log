@@ -1,0 +1,3 @@
+Lean sources scanned / 182
+Pattern / \b(?:sorry|admit|native_decide|unsafe|axiom)\b
+Matches / 0

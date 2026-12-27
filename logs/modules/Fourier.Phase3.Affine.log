@@ -1,0 +1,4 @@
+✔ [4839/4855] Built Fourier.Phase3.Affine (1.6s)
+
+'Books.AnalysisOfBooleanFunctions.regular_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Books.AnalysisOfBooleanFunctions.affine_regular' depends on axioms: [propext, Classical.choice, Quot.sound]

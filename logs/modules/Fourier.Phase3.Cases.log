@@ -1,0 +1,6 @@
+✔ [4623/4855] Built Fourier.Phase3.Cases (1.4s)
+
+'Fourier.Batch.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.entry_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.valid_to_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.gather_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

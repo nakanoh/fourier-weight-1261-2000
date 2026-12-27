@@ -1,0 +1,8 @@
+✔ [4607/4855] Built Fourier.Phase3.SharpCos (1.6s)
+
+'Fourier.Sharp.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.cosUp_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.cosUp_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.cosUp_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.prod_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Sharp.product_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

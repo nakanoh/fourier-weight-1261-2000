@@ -1,0 +1,10 @@
+✔ [4597/4855] Built Fourier.Phase1.MatchVariance (1.3s)
+
+'Fourier.Match.V_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.V_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.mean_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.mean_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.mean_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.delta_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.root_delta' depends on axioms: [propext, Classical.choice, Quot.sound]

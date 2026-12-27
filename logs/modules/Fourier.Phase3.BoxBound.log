@@ -1,0 +1,18 @@
+✔ [4598/4855] Built Fourier.Phase3.BoxBound (1.4s)
+
+'Fourier.BoxBound.gap_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.sum_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.tail_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.head_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.sharp_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.exponent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.rounded_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.digit_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.pack_checked' depends on axioms: [propext]
+'Fourier.BoxBound.first_enough' depends on axioms: [propext, Classical.choice]
+'Fourier.BoxBound.first_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.BoxBound.mixed_valid' depends on axioms: [propext, Classical.choice, Quot.sound]

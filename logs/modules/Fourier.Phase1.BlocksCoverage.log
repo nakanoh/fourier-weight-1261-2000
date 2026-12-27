@@ -1,0 +1,5 @@
+✔ [4515/4855] Built Fourier.Phase1.BlocksCoverage (796ms)
+
+'Fourier.Blocks.keys' does not depend on any axioms
+'Fourier.Blocks.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.gap_two' depends on axioms: [propext, Classical.choice, Quot.sound]

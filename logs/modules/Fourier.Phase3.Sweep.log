@@ -1,0 +1,7 @@
+✔ [4640/4855] Built Fourier.Phase3.Sweep (1.3s)
+
+'Fourier.Batch.span_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.span_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.test_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.testLabel_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.sweep_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

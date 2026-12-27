@@ -1,0 +1,7 @@
+✔ [4499/4855] Built Fourier.Phase2.Exp (1.2s)
+
+'Fourier.Fixed.up_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Fixed.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Fixed.sqUp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Fixed.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Fixed.exp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

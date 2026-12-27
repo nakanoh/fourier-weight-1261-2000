@@ -1,0 +1,7 @@
+✔ [4528/4855] Built Fourier.Phase3.Lookup (1.6s)
+
+'Fourier.Lookup.checked_pages' does not depend on any axioms
+'Fourier.Lookup.checked_rows' does not depend on any axioms
+'Fourier.Lookup.raw_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Lookup.raw_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Lookup.cap_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

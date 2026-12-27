@@ -1,0 +1,3 @@
+✔ [4647/4855] Built Fourier.Phase3.Chunks.Chunk082 (4.6s)
+
+'Fourier.Batch.verified082' depends on axioms: [propext, Classical.choice]

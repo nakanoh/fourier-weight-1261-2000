@@ -1,0 +1,8 @@
+✔ [4636/4855] Built Fourier.Phase1.MatchTie (1.2s)
+
+'Fourier.Match.commute4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.perm_expect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.perm_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.onTie_le_tied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.onTie_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.tied_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

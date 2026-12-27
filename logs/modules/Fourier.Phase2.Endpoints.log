@@ -1,0 +1,8 @@
+✔ [4822/4855] Built Fourier.Phase2.Endpoints (478ms)
+
+'Fourier.Grid.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.correct_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.fast_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.fast_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.totals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+✔ [4606/4855] Built Fourier.Phase1.MatchNorm (1.1s)
+
+'Fourier.Match.cs4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.jensen4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.three_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

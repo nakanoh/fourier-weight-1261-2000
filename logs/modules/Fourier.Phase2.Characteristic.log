@@ -1,0 +1,5 @@
+✔ [4552/4855] Built Fourier.Phase2.Characteristic (1.2s)
+
+'Fourier.Poly.characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.dot_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.F_large' depends on axioms: [propext, Classical.choice, Quot.sound]

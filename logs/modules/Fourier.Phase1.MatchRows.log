@@ -1,0 +1,10 @@
+✔ [4820/4855] Built Fourier.Phase1.MatchRows (1.7s)
+
+'Fourier.Match.tie_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.tie_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.tie_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.tie_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.aggregated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.row_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.row_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.positive' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+✔ [4829/4855] Built Fourier.Phase3.Sound (1.8s)
+
+'Fourier.Batch.gauss_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.scaled_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.scaled_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.zero_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.digit_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.near_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.test_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.batch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

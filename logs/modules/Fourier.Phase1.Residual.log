@@ -1,0 +1,8 @@
+✔ [4827/4855] Built Fourier.Phase1.Residual (1.0s)
+
+'Fourier.Blocks.transverse_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.dval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.dpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.radius_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.ellipse_to_tie' depends on axioms: [propext, Classical.choice, Quot.sound]

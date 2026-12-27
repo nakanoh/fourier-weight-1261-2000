@@ -1,0 +1,38 @@
+✔ [4605/4855] Built Fourier.Phase1.HeavyMoment (8.5s)
+
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.addInt_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.cast_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm012' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm036' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm048' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm060' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm072' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm084' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm096' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm120' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm132' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm144' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm156' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm168' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm180' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm192' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm204' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm228' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm240' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm252' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm264' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm276' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm288' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.hm300' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Fourier.Phase1.HeavyMoment.0.Fourier.Blocks.heavy_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Fourier.Blocks.heavy_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+✔ [4529/4855] Built Fourier.Phase3.Data (12s)
+
+'Fourier.Cert.size_certificate' does not depend on any axioms
+'Fourier.Cert.leaf_count' does not depend on any axioms
+'Fourier.Cert.valid_splits' does not depend on any axioms
+'Fourier.Cert.certificate_tally' does not depend on any axioms
+'Fourier.Cert.certificate_sound' depends on axioms: [propext]

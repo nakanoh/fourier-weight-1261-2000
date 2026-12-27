@@ -1,0 +1,93 @@
+name: Lean verification
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  LEAN_NUM_THREADS: "2"
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Scan tracked Lean sources
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, subprocess
+          files = subprocess.check_output(["git", "ls-files", "-z", "--", "*.lean"]).decode().split("\0")
+          files = [Path(f) for f in files if f]
+          if not files:
+              raise SystemExit("No Lean files found")
+          pattern = re.compile(r"\b(?:sorry|admit|native_decide|unsafe|axiom)\b")
+          hits = [f"{p}:{n} {m[0]}" for p in files
+                  for n, line in enumerate(p.read_text().splitlines(), 1)
+                  for m in pattern.finditer(line)]
+          print(f"Scanned {len(files)} Lean files, {len(hits)} forbidden tokens")
+          if hits:
+              raise SystemExit("\n".join(hits))
+          PY
+
+      - uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: true
+          use-github-cache: false
+          build: false
+          test: false
+          lint: false
+
+      - name: Build the full library
+        run: |
+          ulimit -s 65536
+          lake build
+
+      - name: Audit every theorem and lemma
+        run: |
+          set -euo pipefail
+          ulimit -s 65536
+          lake env lean Audit.lean 2>&1 | tee "$RUNNER_TEMP/axioms.log"
+          python3 - <<'PY'
+          from pathlib import Path
+          import os, re, sys
+          sys.path.insert(0, "scripts")
+          from declarations import sources, entries, printed
+
+          expected = [printed(p, k, priv) for p in sources for k, priv in entries(p)]
+          text = (Path(os.environ["RUNNER_TEMP"]) / "axioms.log").read_text()
+          reports = re.findall(
+              r"^'(.+)' (?:does not depend on any axioms|depends on axioms:\s*\[([^\]]*)\])\s*$",
+              text, re.M)
+          if not expected or [name for name, _ in reports] != expected:
+              raise SystemExit("Incomplete or unexpected theorem inventory")
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          dependencies = {}
+          for name, raw in reports:
+              used = {s.strip() for s in raw.split(",") if s.strip()}
+              if used - allowed:
+                  raise SystemExit(f"{name} uses unexpected axioms {used - allowed}")
+              dependencies[name] = used
+          for name in ["Fourier.slice_control", "Fourier.product_control",
+                       "Fourier.reduce_to_two_estimates",
+                       "Books.AnalysisOfBooleanFunctions.goal1261",
+                       "Books.AnalysisOfBooleanFunctions.degree_1_weight_1261_2000"]:
+              if dependencies.get(name) != allowed:
+                  raise SystemExit(f"Missing or unexpected axiom report for {name}")
+          print(f"Verified {len(reports)} declarations. Only the three standard axioms are allowed.")
+          PY
+
+      - name: Check the final statements
+        run: lake env lean Statements.lean

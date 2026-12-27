@@ -1,0 +1,9 @@
+✔ [4821/4855] Built Fourier.Phase1.OmitShift (1.9s)
+
+'Fourier.Omit.centered_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.cen_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.centered_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.rest_cen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.one_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Omit.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]

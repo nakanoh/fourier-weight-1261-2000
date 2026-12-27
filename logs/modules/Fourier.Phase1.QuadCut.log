@@ -1,0 +1,15 @@
+✔ [4564/4855] Built Fourier.Phase1.QuadCut (1.7s)
+
+'Fourier.Quad.pair_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.top_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.four_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.pair_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.delta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.mark_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.mark_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.gap4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.norm4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.dom_contra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.cut4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Quad.prefix4' depends on axioms: [propext, Classical.choice, Quot.sound]

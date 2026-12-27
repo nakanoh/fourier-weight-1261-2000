@@ -1,0 +1,11 @@
+Lean project modules / 180
+Public theorem/lemma declarations / 833
+Private theorem/lemma declarations / 37
+Total named theorem/lemma declarations / 870
+Independent of axioms / 178
+Classical.choice / 682
+Quot.sound / 588
+propext / 692
+Other dependencies / 0
+Forbidden tokens / 0
+Statements.lean / passed, 9 additional dependency checks

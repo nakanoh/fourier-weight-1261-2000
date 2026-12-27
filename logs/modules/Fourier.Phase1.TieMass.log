@@ -1,0 +1,6 @@
+✔ [4631/4855] Built Fourier.Phase1.TieMass (1.4s)
+
+'Fourier.Blocks.tie_distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.tie_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.tie_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.balanced_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

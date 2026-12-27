@@ -1,0 +1,5 @@
+✔ [3271/3326] Built Fourier.Phase3.Tree (351ms)
+
+'Fourier.Cert.sqSum_mono' does not depend on any axioms
+'Fourier.Cert.fits_active' depends on axioms: [propext]
+'Fourier.Cert.tree_sound' depends on axioms: [propext]

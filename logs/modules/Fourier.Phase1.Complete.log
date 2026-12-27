@@ -1,0 +1,6 @@
+✔ [4849/4855] Built Fourier.Phase1.Complete (1.3s)
+
+'Fourier.balanced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.all_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.slice_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.reduce_to_products' depends on axioms: [propext, Classical.choice, Quot.sound]

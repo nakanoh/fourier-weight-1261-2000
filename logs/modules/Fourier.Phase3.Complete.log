@@ -1,0 +1,6 @@
+✔ [4851/4855] Built Fourier.Phase3.Complete (10s)
+
+'Fourier.Batch.gathered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.join_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Batch.every_item' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.product_control' depends on axioms: [propext, Classical.choice, Quot.sound]

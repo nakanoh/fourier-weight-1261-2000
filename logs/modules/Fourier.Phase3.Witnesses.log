@@ -1,0 +1,4 @@
+✔ [4582/4855] Built Fourier.Phase3.Witnesses (28s)
+
+'Fourier.Cert.arithmetic_ok' depends on axioms: [propext, Classical.choice]
+'Fourier.Cert.discharge' depends on axioms: [propext, Classical.choice, Quot.sound]

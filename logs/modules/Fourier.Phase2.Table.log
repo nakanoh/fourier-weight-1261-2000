@@ -1,0 +1,3 @@
+✔ [4523/4855] Built Fourier.Phase2.Table (1.5s)
+
+'Fourier.Grid.checks_spec' depends on axioms: [propext, Classical.choice, Quot.sound]

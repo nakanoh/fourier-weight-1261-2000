@@ -1,0 +1,8 @@
+✔ [4585/4855] Built Fourier.Phase1.MatchPairs (4.5s)
+
+'Fourier.Match.count_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.equiv_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.pairs_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.form_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Match.Pairs.distribution' depends on axioms: [propext, Classical.choice, Quot.sound]

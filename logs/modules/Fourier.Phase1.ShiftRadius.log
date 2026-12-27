@@ -1,0 +1,6 @@
+✔ [4837/4855] Built Fourier.Phase1.ShiftRadius (1.7s)
+
+'Fourier.Blocks.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.minus_one_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.approx_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Blocks.shift_radius' depends on axioms: [propext, Classical.choice, Quot.sound]

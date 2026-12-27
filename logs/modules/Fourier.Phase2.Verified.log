@@ -1,0 +1,4 @@
+✔ [4832/4855] Built Fourier.Phase2.Verified (1.3s)
+
+'Fourier.Poly.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Poly.polynomial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

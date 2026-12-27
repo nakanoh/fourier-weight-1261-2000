@@ -1,0 +1,13 @@
+✔ [4513/4855] Built Fourier.Phase2.Unpack (694ms)
+
+'Fourier.Grid.loss12_upper' depends on axioms: [propext]
+'Fourier.Grid.loss18_upper' depends on axioms: [propext]
+'Fourier.Grid.loss_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.total_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.no_carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.total_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.padded_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.column_total' depends on axioms: [propext, Classical.choice]
+'Fourier.Grid.packed_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.test_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fourier.Grid.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
