@@ -33,7 +33,7 @@ We preserved all 50 lower-level modules from the previous version. `logs/continu
 
 ## Definitions and input
 
-The version of [Google DeepMind's Degree1Weight.lean](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Books/AnalysisOfBooleanFunctions/Degree1Weight.lean) consulted on the main branch has Git blob ID `8e4c53ea6c347b62cc486a11804256ff96536947`. In `Fourier/Phase1/Cube.lean` we included `fourierCoeff`, `fourierWeightLE`, and `IsLTF` under the same namespace. `Cube (Fin n)` abbreviates the type of functions from Fin n to ZMod 2. We did not import the upstream project or run the comparison tool. `weight_eq` rewrites the definition in terms of the empty set and singletons as the squared mean plus the sum of the squared first-order correlations.
+The version of [Google DeepMind's Degree1Weight.lean](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Books/AnalysisOfBooleanFunctions/Degree1Weight.lean) consulted on the main branch has Git blob ID `8e4c53ea6c347b62cc486a11804256ff96536947`. In `Fourier/Phase1/Cube.lean` we included `fourierCoeff`, `fourierWeightLE`, and `IsLTF` under the same namespace. `Cube (Fin n)` abbreviates the type of functions from Fin n to ZMod 2. The project uses local definitions. The comparator checks the two statements in `Challenge.lean` against `Solution.lean` independently of the upstream project. `weight_eq` rewrites the definition in terms of the empty set and singletons as the squared mean plus the sum of the squared first-order correlations.
 
 The input file `data/fourier_certificate.json` is 77,208 bytes long. Its SHA-256 is `fd950509815f9920df719758b67e36f77c895c76e30f1852127c219dead971fb`. The top-level keys are `weights`, `scores`, and `tree`. All leaves are null. The input does not specify which polynomials and per-frequency upper bounds to use, so we recomputed the candidates.
 
@@ -59,7 +59,13 @@ python3 scripts/reproduce.py
 
 `module_logs.py` requires a log containing build lines for every module. An incremental build log does not provide all the entries. `reproduce.py` regenerates the integer certificates and the code connecting them to the proof in a temporary directory, then compares 102 Lean files byte for byte. The search script `witnesses.py` uses floating-point arithmetic, so rounding of candidates may vary across environments. Lean checks the distributed integer candidates and auxiliary data. The proof does not take the results of Python computations as assumptions.
 
-### Verification record for this version
+### Continuous verification
+
+The two targets in `comparator.json` are the `Palomar` versions of the theorems above. `Solution.lean` derives them from `Fourier.lean`. The separate `Challenge.lean` imports only the cube definitions and contains the two statement placeholders.
+
+CI verifies every tracked file against `SHA256SUMS` except the manifest itself. It checks the module headers, file limits, forbidden tokens, and common credential and temporary file patterns. The proof job runs `lake --wfail build`, builds the audit and statement modules with the same warning policy, and compiles the challenge separately. It audits the library and both solution declarations, then compares the verbose `leanchecker` replay list against all tracked Lean sources. A separate Linux job runs `lake comparator --json` with the default bubblewrap sandbox and requires both a sandboxed run and an accepted verdict.
+
+### Original local verification record
 
 | Item | Result |
 |---|---|

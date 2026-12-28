@@ -19,7 +19,7 @@ for source in sources:
 assert len(set(names)) == len(names)
 audit = Path("Audit.lean")
 audit.write_text("\n".join(header + [""] + commands) + "\n")
-forbidden = re.compile(r'\b(?:sorry|admit|native_decide|unsafe|axiom)\b')
+forbidden = re.compile(r'\b(?:sorry|admit|native_decide|unsafe|axiom|implemented_by)\b')
 files = sources + [Path("Solution.lean"),Path("Challenge.lean"),audit,Path("Statements.lean")]
 assert set(files) == set(Path(".").glob("*.lean")) | set(Path("Fourier").rglob("*.lean"))
 hits = [f"{p} line {i} {m[0]}" for p in files for i,s in enumerate(p.read_text().splitlines(),1)

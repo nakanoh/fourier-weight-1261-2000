@@ -1,0 +1,60 @@
+schema_version: "0.4"
+
+project:
+  name: "A lower bound of 1261/2000 for Fourier weight up to degree one in every dimension"
+  description: >-
+    For the sign of any real affine form on the uniform Boolean cube,
+    the Fourier weight of degrees zero and one is at least 1261/2000.
+    The sign at zero is positive. The proof allows arbitrary dimension
+    and does not assume regularity of the coefficients.
+  license: "Apache-2.0"
+  authors: ["Hirofumi Nakano"]
+  responsible_maintainers: ["Hirofumi Nakano"]
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["06E30", "42C10"]
+
+sources:
+  - title: "A lower bound of 1261/2000 for Fourier weight up to degree one in every dimension"
+    type: "other"
+    location: "https://github.com/nakanoh/fourier-weight-1261-2000/blob/9dd14c3a12c3a69e104e4f6b92b154bcf453da8f/README.md"
+    relationship: "formalizes"
+    note: "Proof outline and description of the finite certificates."
+  - title: "Analysis of Boolean Functions, Degree1Weight"
+    authors: ["The Formal Conjectures Authors"]
+    type: "other"
+    location: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Books/AnalysisOfBooleanFunctions/Degree1Weight.lean"
+    relationship: "adapts"
+    note: "Definitions of Fourier coefficients, Fourier weight and linear threshold functions. The bound proved here is 1261/2000."
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      models: ["GPT-6"]
+
+review:
+  status: "AI-assisted verification setup. No independent peer review claimed."
+
+verification:
+  scope: >-
+    Both declarations in Solution and all their proof dependencies.
+    The two placeholders in the separate Challenge module specify
+    statements for comparison and are excluded from the proof count.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+declarations:
+  - lean: "Books.AnalysisOfBooleanFunctions.Palomar.goal1261"
+    module: "Solution"
+    status: "proved"
+    note: "The dimension-free inequality stated as Goal1261."
+  - lean: "Books.AnalysisOfBooleanFunctions.Palomar.degree_1_weight_1261_2000"
+    module: "Solution"
+    status: "proved"
+    note: "The inequality for an arbitrary function f satisfying IsLTF f."
+
+acknowledgements: >-
+  The proof uses Lean 4 and Mathlib. The definitions follow Formal Conjectures.
