@@ -1,4 +1,4 @@
-schema_version: "0.4"
+version: "v0.4"
 
 project:
   name: "A lower bound of 1261/2000 for Fourier weight up to degree one in every dimension"
